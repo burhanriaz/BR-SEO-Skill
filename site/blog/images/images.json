@@ -167,5 +167,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "google-business-profile-optimization-checklist": {
+  "id": "cover:google-business-profile-optimization-checklist",
+  "file": "google-business-profile-optimization-checklist.jpg",
+  "alt": "Cover card: Google Business Profile optimization checklist",
+  "query": "",
+  "title": "Google Business Profile optimization checklist",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "internal-linking-strategy-hubs-spokes-and-click-depth": {
+  "id": "cover:internal-linking-strategy-hubs-spokes-and-click-depth",
+  "file": "internal-linking-strategy-hubs-spokes-and-click-depth.jpg",
+  "alt": "Cover card: Internal linking strategy: hubs, spokes and click depth",
+  "query": "",
+  "title": "Internal linking strategy: hubs, spokes and click depth",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "what-is-an-agent-skill-seo-workflows-for-claude-chatgpt-codex-and-gemini": {
+  "id": "cover:what-is-an-agent-skill-seo-workflows-for-claude-chatgpt-codex-and-gemini",
+  "file": "what-is-an-agent-skill-seo-workflows-for-claude-chatgpt-codex-and-gemini.jpg",
+  "alt": "Cover card: What is an Agent Skill? SEO workflows for Claude, ChatGPT, Codex and Gemini",
+  "query": "",
+  "title": "What is an Agent Skill? SEO workflows for Claude, ChatGPT, Codex and Gemini",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
