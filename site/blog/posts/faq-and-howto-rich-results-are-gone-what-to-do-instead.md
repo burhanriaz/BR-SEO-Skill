@@ -94,7 +94,7 @@ For a how-to guide, use `BlogPosting` or `Article` and write the steps as a real
 }
 ```
 
-Notice that the steps aren't in the markup at all. They live in the visible `<ol>`, which is what readers and crawlers actually consume.
+The steps aren't in the markup at all. They live in the visible `<ol>`, which is what readers and crawlers read.
 
 ### 4. Add video key moments if there's a video
 

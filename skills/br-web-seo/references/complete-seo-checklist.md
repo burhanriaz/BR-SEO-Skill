@@ -69,7 +69,7 @@ completeness or to plan work. Mark `[x]` done · `[ ]` gap · `[–]` n/a.
 - [ ] Reclaim lost & broken links
 - [ ] Replicate competitors' links
 - [ ] Replace competitors' broken links
-- [ ] Leverage guest posting, HARO & Digital PR
+- [ ] Earn links through guest posts, journalist-request services and digital PR
 - [ ] Anchor texts look natural
 - [ ] Monitor backlink quality (disavow only when required)
 - [ ] Promote content through social media

@@ -1,6 +1,6 @@
 ---
 title: "SEO vs AEO vs GEO: what's different and what stays the same"
-description: SEO vs AEO vs GEO compared: goals, tactics and metrics for rankings, direct answers and AI citations, and the shared foundation all three depend on.
+description: Rankings, direct answers and AI citations each need different tactics and metrics, but all three sit on the same crawlable, indexed foundation.
 date: 2026-11-27
 cluster: AI Search & GEO
 tags: seo, aeo, geo, ai search, strategy
@@ -82,7 +82,7 @@ There is no "position 3" in an AI answer. You measure by running a fixed set of 
 
 Imagine a company that sells a payroll tool and wants visibility for "how to run payroll for a small business."
 
-- **SEO target:** a comprehensive guide that ranks on page one, with internal links to the product's features.
+- **SEO target:** a thorough guide that ranks on page one, with internal links to the product's features.
 - **AEO target:** a section titled "How do you run payroll for a small business?" with a five-step numbered list right below it, aiming for the featured snippet.
 - **GEO target:** the same guide, but with explicit facts (filing deadlines named by form, dated), an original checklist nobody else publishes, consistent company facts across the web, and inclusion in third-party "best payroll software" articles that AI engines cite for the commercial follow-up questions.
 

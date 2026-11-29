@@ -1,6 +1,6 @@
 ---
 title: How to fix a slow Largest Contentful Paint
-description: How to fix a slow Largest Contentful Paint: find the LCP element, measure its four subparts, and fix the slow one, from TTFB to image discovery and rendering.
+description: Find your LCP element, split its time into four subparts, and fix the slow one, whether that's server response, image discovery, load time or rendering.
 date: 2026-11-28
 cluster: Performance & Core Web Vitals
 tags: lcp, core web vitals, page speed, ttfb
@@ -110,7 +110,7 @@ Preload and `fetchpriority` have their own pitfalls, such as preloading the wron
 
 If the image is found early but takes a long time to download, it's too big for the device:
 
-- Serve AVIF or WebP, and check the response `Content-Type` to confirm the format actually served.
+- Serve AVIF or WebP, and check the response `Content-Type` to confirm which format is served.
 - Use `srcset` and an accurate `sizes`, so phones don't download a 2,400 px desktop image.
 - Compress harder. Hero photos rarely need maximum quality.
 
@@ -125,9 +125,9 @@ Render delay means the image is downloaded but not yet painted. Common reasons:
 
 ## A worked example (hypothetical)
 
-Here is an invented example of how the diagnosis plays out. A product page has a p75 mobile LCP of 4.1 s. The lab breakdown shows TTFB 600 ms, load delay 1,900 ms, load duration 700 ms, render delay 300 ms. The LCP element is the main product photo.
+A product page has a p75 mobile LCP of 4.1 s. The lab breakdown shows TTFB 600 ms, load delay 1,900 ms, load duration 700 ms, render delay 300 ms. The LCP element is the main product photo.
 
-The load delay is obviously the problem. Viewing the source shows the gallery script sets the photo's `src` after it initializes. The fix is to put the first gallery image in the HTML as a normal `<img>` with `fetchpriority="high"` and let the script take over after that. In the lab, load delay drops close to zero. The team then watches field data for four weeks to confirm.
+Load delay accounts for 1,900 ms of the 4.1 s, so that is where to look. Viewing the source shows the gallery script sets the photo's `src` after it initializes. The fix is to put the first gallery image in the HTML as a normal `<img>` with `fetchpriority="high"` and let the script take over after that. In the lab, load delay drops close to zero. The team then watches field data for four weeks to confirm.
 
 ## Common mistakes
 

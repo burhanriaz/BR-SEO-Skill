@@ -1,6 +1,6 @@
 ---
 title: How to run a complete SEO audit with an AI agent
-description: How to run a complete SEO audit with an AI agent: scope it, collect real evidence, check stable IDs, score with caps, and get a fix report you can ship.
+description: Scope the audit, collect real evidence, check each item against a stable ID, score with caps, and finish with a fix report a developer can ship.
 date: 2026-11-26
 cluster: Audits & Tooling
 tags: seo audit, ai agents, technical seo, workflow, br-web-seo
@@ -45,7 +45,6 @@ Scoping prevents the most common failure: auditing the wrong URLs, or auditing i
 - **Primary goal:** rankings, AI-search citations, rich results, indexation, local visibility or speed.
 - **Stack:** Next.js, Astro, WordPress, a Vite SPA. Fix locations depend on it.
 - **Data available:** GSC, GA4, PageSpeed, a crawler or backlink export.
-- **Report formats** the team wants.
 
 A scoping prompt that works in any agent:
 

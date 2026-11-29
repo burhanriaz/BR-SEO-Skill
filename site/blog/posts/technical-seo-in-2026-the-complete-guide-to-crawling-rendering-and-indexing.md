@@ -1,6 +1,6 @@
 ---
 title: Technical SEO in 2026: the complete guide to crawling, rendering and indexing
-description: Technical SEO in 2026 explained: how crawling, rendering and indexing work, what blocks each stage, and a practical checklist to fix your site in order.
+description: How Google discovers, crawls, renders and indexes a page, what breaks each stage, and a 14-step checklist to fix your site in the right order.
 date: 2026-11-24
 cluster: Technical SEO
 tags: technical seo, crawling, indexing, rendering, javascript seo
@@ -150,7 +150,7 @@ Being crawled doesn't guarantee being indexed. Google indexes pages it considers
 - `<meta name="robots" content="noindex">` in the HTML, or the `X-Robots-Tag: noindex` header for PDFs and other files.
 - If the meta tag and the header conflict, Google applies the more restrictive one.
 - Keep utility pages (cart, account, internal search, thank-you pages) out with `noindex`.
-- Check that no page meant to rank still carries a staging `noindex`. It is the single most damaging one-line bug in SEO.
+- Check that no page meant to rank still carries a staging `noindex`. It is one of the most damaging one-line bugs in SEO.
 
 ```text
 # Response header for a PDF you don't want indexed
@@ -214,7 +214,7 @@ Work through this list from the top. Earlier items block everything below them.
 
 ## Where to go from here
 
-Technical SEO is a foundation, not a project you finish. Each release can reintroduce a `noindex`, break a canonical, or add a redirect chain. The cheapest protection is to check the items above on every deploy, not once a year. The rest of this blog's Technical SEO series goes deeper into each stage: reading the Page indexing report, canonical tags, `noindex` versus disallow, JavaScript frameworks, redirects, sitemaps, soft 404s, crawl budget, faceted navigation, migrations and HTTPS.
+Technical SEO is never finished, because each release can reintroduce a `noindex`, break a canonical, or add a redirect chain. The cheapest protection is to check the items above on every deploy, not once a year. The rest of this blog's Technical SEO series goes deeper into each stage: reading the Page indexing report, canonical tags, `noindex` versus disallow, JavaScript frameworks, redirects, sitemaps, soft 404s, crawl budget, faceted navigation, migrations and HTTPS.
 
 ## Check it with br-web-seo
 

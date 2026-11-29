@@ -29,11 +29,11 @@ These keep the skill effective as it grows (adapted from established
 skill-building guidance):
 
 - **One clear purpose per skill.** `br-web-seo` audits/optimizes websites for search
-  and produces fix reports — nothing else. Resist bolting on unrelated jobs.
+  and produces fix reports, nothing else. Don't bolt on unrelated jobs.
 - **Specialized over monolithic.** When a concern grows large and self-contained
   (e.g. a dedicated local-SEO or GEO skill), prefer splitting it out over
   inflating one giant skill. Within this skill, the `references/` modules are that
-  split at a smaller scale — one topic per file.
+  split at a smaller scale: one topic per file.
 - **Specific instructions beat vague ones.** "Classify intent across the 6 levels
   in `search-intent.md`" is actionable; "do good SEO" is not.
 - **A defined workflow + a standard output format.** Every mode names its steps
@@ -78,5 +78,5 @@ Faiza Parwez (@faizaparwezofficial), the SEO Mastery curriculum at
 ghulamaliseo.com, skill-building guidance from loop.org.pk, and a review pass over
 several SEO books (Google's *SEO Starter Guide*; *The Art of SEO*, 4th ed.,
 O'Reilly; HubSpot's *Introduction to SEO*; Yoast's *Small SEO Guide*; an LPU
-*Search Engine Optimization* course text; and others) — net-new, still-valid items
-only, with dated tactics excluded. Original source links welcome in PRs.
+*Search Engine Optimization* course text; and others). Only net-new, still-valid items
+were kept; dated tactics were left out. Original source links welcome in PRs.

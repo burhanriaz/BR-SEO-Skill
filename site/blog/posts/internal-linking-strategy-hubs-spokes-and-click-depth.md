@@ -1,6 +1,6 @@
 ---
 title: Internal linking strategy: hubs, spokes and click depth
-description: An internal linking strategy that works: build hub and spoke clusters, keep key pages within three clicks, and route authority to the pages that convert.
+description: Group pages into hubs and spokes, keep key pages within three clicks of home, and send the authority your best pages earn to the pages that convert.
 date: 2026-11-29
 cluster: Links & Authority
 tags: internal linking, site architecture, click depth, topic clusters
@@ -106,7 +106,7 @@ Not every link does the same job. Navigation sets the hierarchy, breadcrumbs sho
 - **Inconsistent URL variants.** Link to the canonical form: same trailing slash, same casing, no tracking parameters.
 - **Identical anchors everywhere.** Vary the wording naturally. The [anchor text](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) should describe the target, not repeat one keyword from every page.
 - **Too many links per page.** There is no magic number, but a page with several hundred links is diluting all of them.
-- **Orphaned spokes.** A new article that only appears in a feed for a week, then falls off, is effectively orphaned once it leaves the feed.
+- **Orphaned spokes.** A new article that appears only in a feed is orphaned as soon as it drops off the end.
 
 ## A one-hour internal link review
 
@@ -117,7 +117,7 @@ If you only have an hour, do this:
 3. List the conversion pages that receive fewer than five internal links from content.
 4. Add three to five contextual links to each, from the strongest related pages.
 
-That alone often moves more than a month of outreach, because it uses authority you already have. If you are building links externally too, the [link building guide](/blog/link-building-in-2026-what-still-works/) explains how the two fit together.
+On many sites that does more than a month of outreach would, because it uses authority you already have. If you are building links externally too, the [link building guide](/blog/link-building-in-2026-what-still-works/) explains how the two fit together.
 
 ## Check it with br-web-seo
 

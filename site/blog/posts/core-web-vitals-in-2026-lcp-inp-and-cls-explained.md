@@ -1,6 +1,6 @@
 ---
 title: Core Web Vitals in 2026: LCP, INP and CLS explained
-description: Core Web Vitals in 2026 explained: what LCP, INP and CLS measure, the good and poor thresholds, how Google collects the data, and how to fix each one.
+description: What LCP, INP and CLS measure, the thresholds a page must hit at the 75th percentile, where Google gets the data, and the usual fix for each metric.
 date: 2026-11-26
 cluster: Performance & Core Web Vitals
 tags: core web vitals, lcp, inp, cls, page experience
@@ -57,7 +57,7 @@ The baseline fix is simple. Put the hero image in the HTML, don't lazy-load it, 
      fetchpriority="high">
 ```
 
-If TTFB alone is over a second, front-end work won't get you to 2.5 s. Fix the server, the CDN or the caching first. A dedicated post in this cluster walks through the full LCP diagnosis workflow.
+If TTFB alone is over a second, front-end work won't get you to 2.5 s. Fix the server, the CDN or the caching first. The full diagnosis workflow is in [how to fix a slow Largest Contentful Paint](/blog/how-to-fix-a-slow-largest-contentful-paint/).
 
 ## Interaction to Next Paint: responsiveness
 
@@ -149,7 +149,7 @@ onINP(send);
 onCLS(send);
 ```
 
-The `attribution` build tells you *why* a value is high: which element was the LCP, which phase of LCP was slow, and which interaction and script caused a bad INP. Safari 26.2, released in December 2025, added the Largest Contentful Paint and Event Timing APIs, which made LCP and INP [Baseline Newly available](https://web.dev/blog/lcp-and-inp-are-now-baseline-newly-available). Your RUM can now include iPhone users, who are missing from CrUX. Treat early Safari INP numbers with some caution and compare them with your Chrome data before acting on them.
+The `attribution` build tells you *why* a value is high: which element was the LCP, which phase of LCP was slow, and which interaction and script caused a bad INP. Safari 26.2, released in December 2025, added the Largest Contentful Paint and Event Timing APIs, which made LCP and INP [Baseline Newly available](https://web.dev/blog/lcp-and-inp-are-now-baseline-newly-available). Your RUM can now include iPhone users, who are missing from CrUX. Be cautious with early Safari INP numbers, and compare them with your Chrome data before acting on them.
 
 ## Do Core Web Vitals affect rankings?
 
@@ -182,7 +182,7 @@ If you're starting from a failing Search Console report, this order usually give
 
 ## Where Core Web Vitals fit in a wider audit
 
-Performance is one part of technical health, alongside crawling, rendering and indexing. A page that Google can't crawl or index won't benefit from a fast LCP. If you're auditing a whole site, start with the foundations in [technical SEO in 2026](/blog/technical-seo-in-2026-the-complete-guide-to-crawling-rendering-and-indexing/) and treat Core Web Vitals as the next layer once those are sound.
+Performance is one part of technical health, alongside crawling, rendering and indexing. A page that Google can't crawl or index won't benefit from a fast LCP. If you're auditing a whole site, start with the foundations in [technical SEO in 2026](/blog/technical-seo-in-2026-the-complete-guide-to-crawling-rendering-and-indexing/) and move on to Core Web Vitals once those are sound.
 
 The rest of this cluster goes deeper into each topic: fixing LCP, diagnosing INP, stopping layout shift, reading lab and field data, images, fonts, third-party scripts, caching, mobile-first indexing, and performance budgets.
 

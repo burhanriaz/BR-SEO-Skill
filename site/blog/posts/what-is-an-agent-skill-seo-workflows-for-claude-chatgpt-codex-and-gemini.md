@@ -41,7 +41,7 @@ Everything else is convention. `references/` holds documentation the agent reads
 
 ## How agents load a skill
 
-The clever part is what the spec calls progressive disclosure:
+What keeps this cheap is what the spec calls progressive disclosure:
 
 1. **Metadata (about 100 tokens).** At startup the agent reads only each skill's `name` and `description`.
 2. **Instructions.** When a request matches a description, the agent loads the full `SKILL.md` body. The spec recommends keeping it under 500 lines.
@@ -89,7 +89,7 @@ br-web-seo/
 
 `SKILL.md` maps requests to operating modes: a technical audit, a pre-deploy go/no-go, a drift check between releases, a ranking-drop diagnosis, content optimization, content briefs, keyword research, local SEO, AI-crawler readiness and more. Each mode names its primary reference and its output. A request like "is staging ready to ship?" loads the pre-deployment checklist, not the keyword-research guide.
 
-The scripts use only the Python standard library. `seo_check.py` collects raw-HTML and HTTP evidence and diffs two runs. `export_report.py` turns Markdown reports into PDF, Word, Excel, CSV or HTML. Neither needs an API key.
+The scripts use only the Python standard library. `seo_check.py` collects raw-HTML and HTTP evidence and diffs two runs. `export_report.py` prints each Markdown report to a styled PDF, so every deliverable is one `.md` and one `.pdf`. Neither needs an API key.
 
 ## How it works in each tool
 

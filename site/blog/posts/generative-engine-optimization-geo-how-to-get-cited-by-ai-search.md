@@ -1,6 +1,6 @@
 ---
 title: Generative Engine Optimization (GEO): how to get cited by AI search
-description: Generative engine optimization (GEO) explained: how AI search picks sources, and the access, content and authority work that gets your pages cited.
+description: AI search cites only a handful of sources per answer. How that selection works, and the access, content and authority work that gets your pages cited.
 date: 2026-11-24
 cluster: AI Search & GEO
 tags: geo, ai search, ai overviews, chatgpt search, citations
@@ -29,8 +29,6 @@ So GEO is not a separate trick layered on top of SEO. It is SEO with three chang
 | Googlebot is the crawler that matters | A dozen crawlers and fetchers, each with its own robots.txt token |
 | Links are the main authority signal | Mentions and consistent facts across the sources engines read |
 | Measure rankings and clicks | Measure mentions, citations and share of voice across engines |
-
-This guide focuses on what to do.
 
 ## How AI search chooses what to cite
 
@@ -133,7 +131,7 @@ Models ground claims against text. Help them:
 
 ### Use structures that extract cleanly
 
-Definitions, numbered steps, comparison tables and short question-and-answer sections are the formats AI answers most often reuse. Use question-shaped headings that match how people actually ask, then answer directly beneath.
+Definitions, numbered steps, comparison tables and short question-and-answer sections are the formats AI answers most often reuse. Use question-shaped headings worded the way people ask, then answer directly beneath.
 
 FAQ sections are still worth writing as visible content, but Google retired FAQ rich results for all sites on May 7, 2026, and HowTo rich results in 2023. Don't add `FAQPage` markup expecting a SERP feature.
 
@@ -163,7 +161,7 @@ AI answers lean on sources engines already trust: established publications, revi
 
 ### Make your entity unambiguous
 
-Use the same company name, description, founding facts, locations and product names everywhere: your site, social profiles, directories, app stores and press pages. Add `Organization` markup with a stable `@id` and `sameAs` links to profiles you actually control. When an AI engine sees consistent facts across many sources, it repeats them. When it sees conflicting facts, it hedges, or gets them wrong.
+Use the same company name, description, founding facts, locations and product names everywhere: your site, social profiles, directories, app stores and press pages. Add `Organization` markup with a stable `@id` and `sameAs` links to profiles you control. When an AI engine sees consistent facts across many sources, it repeats them. When it sees conflicting facts, it hedges, or gets them wrong.
 
 ### Earn mentions, not only links
 

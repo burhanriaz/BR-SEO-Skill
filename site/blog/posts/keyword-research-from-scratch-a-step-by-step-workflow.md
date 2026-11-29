@@ -21,13 +21,13 @@ Most keyword research fails because it answers the wrong question. "What are the
 
 So the end product of this workflow is a keyword map. Each row is a cluster with one primary keyword, its secondary keywords, the intent, the page type the results reward, the target URL (existing or new), and a priority score. Writers, developers and whoever approves the budget can all work from it.
 
-If you only take one idea from this guide, take this one: every keyword decision is a page decision.
+The rule under every step that follows: every keyword decision is a page decision.
 
 ## Step 1: Write your seed list
 
 Seeds are the 5 to 20 broad terms that describe what the site does. Pull them from:
 
-- The products or services you actually sell.
+- The products or services you sell.
 - The problems those products solve, phrased as the customer would say them.
 - The job titles or situations of your audience ("office manager", "first-time landlord").
 - The category names competitors use.
@@ -80,7 +80,7 @@ Also note difficulty. A tool score works, but so does a manual read: if the top 
 
 Two keywords that look different can need the same page, and two that look alike can need different ones. "Invoice template" and "free invoice template" probably share a page. "Invoice software" and "invoice template" probably don't, even though they share a word.
 
-The reliable test is to compare what Google ranks. If the same URLs show up in the top ten for two queries, Google treats them as one topic. Record the top ten organic URLs for each keyword (same country, language and device for every check), count exact URL matches for each pair, and group:
+The reliable test is to compare what Google ranks. If the same URLs show up in the top ten for two queries, Google is very likely treating them as one topic. Record the top ten organic URLs for each keyword (same country, language and device for every check), count exact URL matches for each pair, and group:
 
 | Shared top-10 URLs | Decision |
 |:------------------:|----------|
@@ -91,7 +91,7 @@ The reliable test is to compare what Google ranks. If the same URLs show up in t
 
 Pick each cluster's primary keyword: the highest-demand term whose intent matches the page type you'll build. The rest become secondaries.
 
-This step has enough nuance to deserve its own guide. Thresholds, chaining errors and how to handle sparse results are covered in the [post on keyword clustering by SERP overlap](/blog/keyword-clustering-by-serp-overlap-build-pages-that-rank-for-dozens-of-terms/).
+Thresholds, chaining errors and sparse results are covered in the [post on keyword clustering by SERP overlap](/blog/keyword-clustering-by-serp-overlap-build-pages-that-rank-for-dozens-of-terms/).
 
 If you can't check results for every keyword, check the top 50 or so by demand and cluster the rest by meaning. Mark those clusters as unverified so nobody mistakes a guess for a measurement.
 
@@ -188,7 +188,7 @@ Google's [SEO Starter Guide](https://developers.google.com/search/docs/fundament
 
 ## Check it with br-web-seo
 
-br-web-seo's keyword research mode follows this method. It takes your seeds and any exports you have (Search Console, an SEO tool, competitor lists), filters and clusters them by SERP overlap, maps each cluster to a URL and page type, and scores priority. It writes "insufficient data" wherever volume or difficulty is missing rather than estimating, and it delivers a keyword map you can export to CSV or Excel.
+br-web-seo's keyword research mode follows this method. It takes your seeds and any exports you have (Search Console, an SEO tool, competitor lists), filters and clusters them by SERP overlap, maps each cluster to a URL and page type, and scores priority. It writes "insufficient data" wherever volume or difficulty is missing rather than estimating, and it delivers the keyword map as Markdown and PDF.
 
 ```text
 Use the br-web-seo skill to build a keyword map for example.com from the attached Search Console query export. Cluster by SERP overlap, map clusters to existing URLs where they already rank, and prioritize quick wins.

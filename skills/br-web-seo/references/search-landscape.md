@@ -16,7 +16,7 @@ needs** before auditing — the tactics and success metrics differ.
 
 | Dimension | SEO | AEO | AIO | GEO |
 |-----------|-----|-----|-----|-----|
-| **Primary goal** | Rank higher to drive organic traffic | Be chosen as the direct answer in snippets & voice | Leverage AI to create, scale, repurpose content | Be cited by search/AI engines in generated answers |
+| **Primary goal** | Rank higher to drive organic traffic | Be chosen as the direct answer in snippets & voice | Use AI to draft, scale and repurpose content | Be cited by search/AI engines in generated answers |
 | **Search focus** | Traditional engines (Google, Bing) | Engines + featured snippets + voice assistants | Supports SEO/AEO/GEO indirectly | Generative AI search (ChatGPT, Perplexity, AI Overviews) |
 | **Content style** | Keyword-driven, comprehensive, evergreen | Concise, factual, structured | Drafted/co-created with AI, refined by humans | Contextual, authoritative, conversational |
 | **Optimization focus** | Off-page, on-page, technical SEO | Concise Q&A content, snippet-friendly formatting, entity structured data | Multi-format repurposing, AI-assisted scaling | Semantic SEO, credibility signals, brand authority |

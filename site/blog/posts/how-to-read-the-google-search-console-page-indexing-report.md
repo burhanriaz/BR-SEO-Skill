@@ -1,11 +1,11 @@
 ---
 title: How to read the Google Search Console Page indexing report
-description: Learn how to read the Google Search Console Page indexing report: what each not-indexed reason means, which ones to ignore, and how to fix the ones that matter.
+description: Most not-indexed URLs in Search Console are fine. What each reason means, which ones you can ignore, and how to fix the few that cost you traffic.
 date: 2026-11-27
 cluster: Technical SEO
 tags: google search console, indexing, page indexing report, technical seo
 ---
-The Page indexing report in Google Search Console shows how many of your known URLs are indexed and, for the rest, the reason each one isn't. Most "not indexed" entries are normal and intended (redirects, canonicalized duplicates, deliberate `noindex`); the job is to find the few reasons that affect pages you actually want ranking.
+The Page indexing report in Google Search Console shows how many of your known URLs are indexed and, for the rest, the reason each one isn't. Most "not indexed" entries are normal and intended (redirects, canonicalized duplicates, deliberate `noindex`); the job is to find the few reasons that affect pages you want ranking.
 
 ## Key takeaways
 
@@ -32,7 +32,7 @@ If you are new to how crawling, rendering and indexing fit together, our [techni
 
 The most useful click in the whole report is the filter at the top: **All known pages**, **All submitted pages**, or a specific sitemap. Switch to **All submitted pages**.
 
-Now the "Not indexed" count only includes URLs you told Google you want indexed. If your sitemap is clean (only canonical, indexable 200 URLs), every non-indexed URL in this view is a genuine gap. If the sitemap is dirty, this view shows you that too: redirects and `noindex` pages appearing under "submitted" mean the sitemap generator needs fixing.
+Now the "Not indexed" count only includes URLs you told Google you want indexed. If your sitemap is clean (only canonical, indexable 200 URLs), every non-indexed URL in this view is a real gap. If the sitemap is dirty, this view shows you that too: redirects and `noindex` pages appearing under "submitted" mean the sitemap generator needs fixing.
 
 ## The reasons, grouped by what they mean
 

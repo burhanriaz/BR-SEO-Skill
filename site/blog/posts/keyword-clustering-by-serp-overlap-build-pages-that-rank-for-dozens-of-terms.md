@@ -1,11 +1,11 @@
 ---
 title: Keyword clustering by SERP overlap: build pages that rank for dozens of terms
-description: Keyword clustering by SERP overlap groups searches Google already treats as one topic, so one strong page can rank for dozens of terms. Thresholds and method.
+description: Group the searches Google already treats as one topic, so a single strong page can rank for dozens of terms. The overlap thresholds and the method.
 date: 2026-11-28
 cluster: Content & Keywords
 tags: keyword clustering, serp analysis, keyword research, content planning
 ---
-Keyword clustering by SERP overlap means grouping keywords that return the same ranking URLs on Google, then building one page for each group. If two queries share four or more of their top ten results, Google treats them as the same topic, and one page can rank for both. The method replaces guesswork about which words "go together" with evidence from the results themselves.
+Keyword clustering by SERP overlap means grouping keywords that return the same ranking URLs on Google, then building one page for each group. If two queries share four or more of their top ten results, that is strong evidence Google reads them as the same topic, and one page can usually rank for both. The method replaces guesswork about which words "go together" with evidence from the results themselves.
 
 Key takeaways:
 
@@ -23,7 +23,7 @@ People cluster keywords by how they read. Google clusters them by what satisfies
 
 Google describes its own ranking as matching the meaning and intent of a query, not just its words ([How Search works: ranking results](https://www.google.com/search/howsearchworks/how-search-works/ranking-results/)). When Google ranks the same pages for two queries, that is a strong signal it reads them as the same need. Clustering by overlap borrows that judgment.
 
-This is Step 4 of the larger [keyword research workflow](/blog/keyword-research-from-scratch-a-step-by-step-workflow/). Here we go deep on the mechanics.
+This is Step 4 of the larger [keyword research workflow](/blog/keyword-research-from-scratch-a-step-by-step-workflow/). This post covers the mechanics.
 
 ## The method, step by step
 
@@ -83,7 +83,7 @@ Suppose you run a site about home coffee equipment and you check five keywords o
 | how to use an espresso machine | 1 | Related; separate guide, link both ways |
 | espresso machine descaling | 0 | Different topic |
 
-So you'd build one buying guide targeting the first three rows, a separate budget-focused page if the results for "cheap" lean toward lists of low-priced models, and a how-to guide that links to the buying guide. Descaling belongs with maintenance content.
+So you'd build one buying guide targeting the primary keyword and the first two rows, a separate budget-focused page if the results for "cheap" lean toward lists of low-priced models, and a how-to guide that links to the buying guide. Descaling belongs with maintenance content.
 
 These numbers are invented to show the decision logic. Your results will differ.
 

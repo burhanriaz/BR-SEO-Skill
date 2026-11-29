@@ -1,6 +1,6 @@
 ---
 title: Local SEO guide: rank in Google Maps and the local pack
-description: A practical local SEO guide: how Google ranks the local pack and Maps, and the profile, website, review and citation work that improves your local rankings.
+description: Google ranks the local pack and Maps on relevance, distance and prominence. The profile, website, review and citation work that moves the two you control.
 date: 2026-11-26
 cluster: Local & International
 tags: local seo, google maps, local pack, google business profile, reviews

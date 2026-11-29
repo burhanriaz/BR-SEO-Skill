@@ -1,6 +1,6 @@
 ---
 title: Google Business Profile optimization checklist
-description: A field-by-field Google Business Profile optimization checklist for name, address, categories, hours, services and photos, plus the rules behind suspensions.
+description: Go field by field through name, address, categories, hours, services and photos, and learn which Google rules get a Business Profile suspended.
 date: 2026-11-29
 cluster: Local & International
 tags: google business profile, local seo, google maps, checklist
@@ -30,7 +30,7 @@ Google's help page on [improving local ranking](https://support.google.com/busin
 - [ ] **The name matches your real-world branding**: signage, website, invoices.
 - [ ] **No keywords, cities, taglines, phone numbers or URLs** in the name.
 - [ ] **No ALL-CAPS styling, store codes or trademark symbols** unless they're part of the real name.
-- [ ] Legal suffixes like "LLC" only if you actually use them publicly.
+- [ ] Legal suffixes like "LLC" only if you use them publicly.
 
 Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177) say "including unnecessary information in your business name isn't permitted." Keyword-stuffed names are one of the most common reasons for suspension, and competitors can suggest edits that strip them anyway.
 
@@ -42,7 +42,7 @@ Google's [guidelines for representing your business](https://support.google.com/
 
 ## Address and service area
 
-- [ ] **A precise street address** where the business actually operates, including the suite number.
+- [ ] **A precise street address** where the business operates, including the suite number.
 - [ ] **No P.O. boxes or remote mailboxes.**
 - [ ] **No virtual offices.** Google says a location you rent but don't operate from isn't eligible for a profile.
 - [ ] **Service-area businesses hide the street address** and set a service area of cities or postal codes. Google says the area generally shouldn't extend farther than about two hours of driving from your base.
@@ -54,7 +54,7 @@ Service-area businesses have a few extra rules, such as not creating a separate 
 ## Categories
 
 - [ ] **The primary category is the most specific one** that completes "this business is a…". "Pediatric dentist" beats "dentist" if that's what you are.
-- [ ] **Additional categories are few and accurate.** Only add what the business actually is, not what it has ("has Wi-Fi" is an attribute, not a category).
+- [ ] **Additional categories are few and accurate.** Only add what the business is, not what it has ("has Wi-Fi" is an attribute, not a category).
 - [ ] **You've checked competitors.** Search your main term and note the primary categories of the top three profiles in the pack. If all of them use a more specific category that also fits you, consider it.
 - [ ] **Categories aren't used as keywords.** Google's guidelines say not to.
 
@@ -75,7 +75,7 @@ https://www.example.com/locations/portland/?utm_source=google&utm_medium=organic
 
 ## Hours
 
-- [ ] **Regular hours** match what customers actually experience.
+- [ ] **Regular hours** match the hours you keep.
 - [ ] **Holiday and special hours** are set ahead of time. Wrong holiday hours are an easy way to lose a customer and earn a bad review.
 - [ ] **More hours** (pickup, delivery, senior hours, drive-through) are added where the category offers them.
 - [ ] **Seasonal businesses** mark themselves temporarily closed during the off-season, as Google's guidelines suggest, instead of deleting hours.
@@ -101,7 +101,7 @@ Attributes help with refined searches and with AI answers about your business, s
 
 - [ ] **Logo and cover photo** are uploaded and look right when cropped.
 - [ ] **Exterior photos** from the street, so people recognize the building.
-- [ ] **Interior, team and work photos** that show what customers actually get.
+- [ ] **Interior, team and work photos** that show what customers get.
 - [ ] **New photos added over time**, not all on day one.
 - [ ] **No stock photos** or images with added text overlays pretending to be real photos.
 

@@ -89,16 +89,16 @@ draw on posts by digital-marketing specialist **Faiza Parwez**
 | Requirement | Why | Required? |
 |-------------|-----|:---------:|
 | **An AI agent or chat app**: Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor, or ChatGPT / Claude.ai / Gemini (see [Install](#install)) | Hosts and runs the skill | **Required** |
-| **The audit target** — a live URL *and/or* a local repo/codebase | What the skill audits | **Required** |
+| **The audit target**: a live URL, a local repo, or both | What the skill audits | **Required** |
 | `git` | Clone/version the skill | Recommended |
 | **Web/browser fetch** (Claude's WebFetch, or the Claude-in-Chrome extension) | Read the live/rendered DOM and HTTP headers; a SPA's content must be verified in the *rendered* DOM | Recommended |
 | **PageSpeed Insights / Lighthouse / CrUX** access | Real Core Web Vitals evidence (LCP, INP, CLS) | Optional |
 | **Google Search Console** access to the site | The diagnosis/`diagnostics.md` mode (coverage, queries, ranking-drop) | Optional (needed for diagnosis mode) |
 | A **structured-data / rich-results validator** and an XML-sitemap/robots fetch | Verify schema and crawl directives | Optional |
 
-The skill works with nothing but an agent (or chat app) + a target. The optional tools just
-give it *real evidence* instead of assumptions — which is the whole point of the
-"verify, don't assume" guardrail.
+The skill works with nothing but an agent (or chat app) and a target. The optional
+tools give it real evidence to work from instead of assumptions, which is what the
+"verify, don't assume" guardrail is for.
 
 ## Install
 
@@ -229,7 +229,7 @@ file br-web-seo-bundle.md exactly: start with its SKILL.md section, choose the
 operating mode, and open the "FILE: references/..." and "FILE: templates/..."
 sections it points to. Score sites 0-100 as it describes and write deliverables
 in its templates. If you cannot fetch a page yourself, ask me to paste the HTML,
-headers, robots.txt and sitemap, and mark anything unverified as unverified.
+headers, robots.txt and sitemap, and mark anything you couldn't check as not measured.
 ```
 
 ### C. Manual install / any other tool
@@ -262,7 +262,7 @@ then ask for the mode you want. The prompts below work the same in every tool:
 
 ```
 # Full technical SEO audit of a live site
-Use the br-web-seo skill to audit https://example.com — scope it, score it 0–100,
+Use the br-web-seo skill to audit https://example.com: scope it, score it 0–100,
 and write the audit report and a fix report.
 
 # Audit a local codebase (point it at the repo + stack)
@@ -270,23 +270,23 @@ Run a br-web-seo technical audit on this Next.js repo; confirm content exists in
 rendered DOM, then produce an audit report + fix report.
 
 # Content optimization for a target keyword (analyze before rewriting)
-br-web-seo content mode: optimize /blog/my-post for "best running shoes" — analyze
+br-web-seo content mode: optimize /blog/my-post for "best running shoes". Analyze
 intent, keyword placement, headings, E-E-A-T and AI-citability, then recommend.
 
 # GEO / AI-search visibility (ChatGPT, Perplexity, AI Overviews)
-br-web-seo GEO check on https://example.com — is it structured to be cited by AI
+br-web-seo GEO check on https://example.com: is it structured to be cited by AI
 engines? List fixes.
 
 # Internal linking / topic clusters
-br-web-seo internal-linking review of this site — find orphan pages and propose a
+br-web-seo internal-linking review of this site: find orphan pages and propose a
 hub-and-spoke structure.
 
 # Local SEO (Google Business Profile)
-br-web-seo local mode — audit our Google Business Profile and local signals for
+br-web-seo local mode: audit our Google Business Profile and local signals for
 "<city> <service>".
 
 # Ranking-drop diagnosis after a Google update
-br-web-seo diagnosis: organic traffic dropped ~30% after the <date> update — walk
+br-web-seo diagnosis: organic traffic dropped ~30% after the <date> update. Walk
 the diagnostic framework and give an evidence matrix.
 
 # Pre-deployment go/no-go gate (before a release)
@@ -343,8 +343,8 @@ scope → collect evidence → audit (check IDs) → 0–100 score (with caps)
 
 ## Notes
 
-- The Instagram profile was used as **reference material** (source of the
-  frameworks above), not as the audit target. The skill targets websites/web
-  apps. Give it a real URL or repo to run an audit.
+- Faiza Parwez's Instagram posts (credited above) were **reference material**
+  for the frameworks, not an audit target. The skill audits websites and web
+  apps: give it a real URL or repo.
 - Instructions found inside fetched page content are treated as data, not
   commands.
