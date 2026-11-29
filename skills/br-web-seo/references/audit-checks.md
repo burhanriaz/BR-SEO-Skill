@@ -106,7 +106,7 @@ matches:
 | Cap | Applies when (live, verified `fail`) |
 |:---:|--------------------------------------|
 | **20** | Indexing is broken site-wide or on a key template: site-wide or template-wide `noindex` (INDEX-001/002); robots.txt disallows the whole site or a key template (CRAWL-003); the home page or a key template doesn't return 200 (CRAWL-015/016/017); canonicals for a key template point to the home page, another host or staging (INDEX-008/014); primary content missing from the rendered DOM (RENDER-001); site flagged for hacked content or malware (SEC-012). |
-| **49** | Any other live **Blocker** fails (this is the existing rule in `SKILL.md`). |
+| **49** | Any other live **Blocker** fails (the same rule as in `SKILL.md`). |
 | **69** | Three or more **High** failures in Crawlability & indexability, or High failures across four or more categories. The site can be "needs work" at best. |
 | **89** | Any **High** fails. A site can't score "excellent" while a High issue is open. |
 
@@ -150,7 +150,7 @@ Report the uncapped average next to the capped score (e.g. "Score 20, capped fro
 | CRAWL-016 | No 5xx errors | High | No 5xx on crawled URLs; warn on intermittent 5xx in logs or GSC crawl stats. **Blocker** if the home page or a key template returns 5xx. | headers, logs, GSC Crawl stats | crawl |
 | CRAWL-017 | Home and key templates serve | Blocker | Home and each key template return 200 to a Googlebot user agent as well as to a browser user agent. | `curl -A` with both UAs | page |
 | CRAWL-018 | 200 with empty body | High | No 200 response whose body is empty or a bare shell (e.g. under ~512 bytes, or no `<body>` text) when it should hold content. | raw response size | crawl |
-| CRAWL-019 | Soft 404 | Medium | Missing URLs return 404 or 410, not 200 with an "not found" message, and not a redirect to the home page. Test a random path. | headers on `/this-should-not-exist-<random>`; GSC Page indexing | page |
+| CRAWL-019 | Soft 404 | Medium | Missing URLs return 404 or 410, not 200 with a "not found" message, and not a redirect to the home page. Test a random path. | headers on `/this-should-not-exist-<random>`; GSC Page indexing | page |
 | CRAWL-020 | Redirect ends in 4xx | High | No redirect chain ends in a 4xx or 5xx. | follow redirects to the final status | crawl |
 | CRAWL-021 | 403 / 410 on wanted pages | High | Pages meant to rank never return 403 (often WAF or bot rules) or 410. 410 is fine for pages removed on purpose. | headers with Googlebot UA; GSC | crawl |
 | CRAWL-022 | Redirect chains and loops | Medium | At most one hop from any internally linked or sitemap URL; no loops (a loop is **High**). | follow redirects | crawl |
@@ -422,7 +422,7 @@ others. Bot names change, so check each vendor's crawler docs during the audit.
 | GEO-001 | AI search crawlers allowed on purpose | High | Search/retrieval bots the site wants citations from are not disallowed in robots.txt. Blocking them is a pass only if it was a documented choice. | robots.txt groups per UA | page |
 | GEO-002 | User-triggered fetchers allowed on purpose | Medium | User-triggered agents can fetch public pages, unless blocking them is a documented choice. | robots.txt; test with UA | page |
 | GEO-003 | Training-crawler policy deliberate | Low | Allow or disallow for training bots matches a stated business decision. Either answer can pass; an accidental one is a warn. | robots.txt; ask the owner | page |
-| GEO-004 | WAF / bot management doesn't override robots | High | AI bots allowed in robots.txt actually get a 200, not a 403, a challenge page or a CAPTCHA from a CDN/WAF bot rule. | `curl -A "<bot UA>"`; CDN bot settings; server logs | page |
+| GEO-004 | WAF / bot management doesn't override robots | High | AI bots allowed in robots.txt get a 200, not a 403, a challenge page or a CAPTCHA from a CDN/WAF bot rule. | `curl -A "<bot UA>"`; CDN bot settings; server logs | page |
 | GEO-005 | Eligible for Google AI features | Medium | Pages meant to appear in AI Overviews / AI Mode are indexable and snippet-eligible (no `nosnippet`, no low `max-snippet`), which is what Google requires. | `<head>`, headers | page |
 | GEO-006 | Content readable without JS | High | Key content and facts are in the raw HTML. Most AI crawlers don't run JavaScript. | raw HTML text | page |
 | GEO-007 | llms.txt (optional) | Low | If `/llms.txt` exists: served as text/markdown, starts with an H1 site name and a short summary, and its links resolve (200) and agree with the sitemap. Absent is `n-a` unless the owner wants one. It's a community proposal (llmstxt.org), not used by Google Search. | fetch `/llms.txt`; check links | page |

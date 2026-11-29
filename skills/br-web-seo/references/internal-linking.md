@@ -1,9 +1,9 @@
 # Internal Linking: the 12 types + cluster strategy
 
-Internal linking is one of the most **controllable** parts of SEO, yet many sites
-treat it as "add a few links between related pages." A strong strategy helps
-engines discover important URLs, understand page relationships, and navigate site
-structure. Not all internal links serve the same purpose — audit for the right
+Internal links are fully under the site's **control**, yet many sites treat them
+as "add a few links between related pages." Planned links help engines discover
+important URLs, understand how pages relate, and move through the site's
+structure. Each link type below does a different job, so audit for the right
 type in the right place.
 
 ## The 12 internal-link types
@@ -16,7 +16,7 @@ type in the right place.
 | 4 | **Footer links** | Consistent access to essential supporting pages | Support navigation and discovery of important pages |
 | 5 | **Sidebar links** | Connect related content/categories via sidebar | Improve content discovery and access to relevant pages |
 | 6 | **Hub-to-spoke links** | Central topic page → supporting articles/subtopics | Clarify topic relationships; improve discovery across clusters |
-| 7 | **Spoke-to-hub links** | Supporting articles → their primary topic hub | Reinforce topic hierarchy; guide users to comprehensive resources |
+| 7 | **Spoke-to-hub links** | Supporting articles → their primary topic hub | Reinforce topic hierarchy; send users up to the broader hub page |
 | 8 | **Sibling page links** | Connect closely related pages in the same topic/category | Support contextual discovery; strengthen related-page relationships |
 | 9 | **Related content links** | Recommend articles/products/resources by relevance | Encourage exploration; improve discovery of related pages |
 | 10 | **In-page anchor links** | Jump to sections via fragment identifiers (`#id`) | Improve navigation & accessibility on long-form pages |

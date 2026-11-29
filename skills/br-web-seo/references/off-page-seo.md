@@ -6,7 +6,7 @@ links, brand mentions, and reputation — is how it *earns* authority. This skil
 signals **from other sites**. Pairs with `authority-and-entities.md` (digital PR,
 entity reputation) and `common-seo-mistakes.md` (link anti-patterns).
 
-> The modern rule: **earn** links by being genuinely citation-worthy. Every
+> The rule: **earn** links by publishing things people want to cite. Every
 > "acquire links fast" shortcut below the line is a Google link-scheme violation.
 
 > **INSUFFICIENT DATA rule.** Backlink findings need data: a GSC Links export
@@ -35,12 +35,12 @@ authoritative domains beats hundreds from one source.
 
 - **Linkable assets / link magnets** — build things worth citing: original
   research & data, free tools/calculators, definitive guides, useful infographics,
-  templates. Then do **authentic outreach** to people who'd genuinely reference them.
+  templates. Then do **authentic outreach** to people likely to reference them.
 - **Digital PR** — become a *source* journalists and AI engines quote (data,
   expert quotes, studies, partnerships). See `authority-and-entities.md`.
 - **Content amplification** — make assets one-click shareable (social, email) to
   widen reach and attract natural links; promotion is part of earning links.
-- **Newsjacking** — publish timely, genuinely useful takes tied to current events
+- **Newsjacking** — publish timely, useful takes tied to current events
   to attract links from news outlets and industry voices.
 - **Creative-Commons image publishing** — release freely licensed images/graphics
   that require an attribution link back. Low-impact but legitimate.
@@ -82,7 +82,7 @@ look, never as a verdict.
 
 Toxic patterns to flag: PBN footprints (same theme/IP/registrant, thin
 "blogs"), paid placements without `rel="sponsored"`, link exchanges, hacked-page
-injections, auto-generated directories. Most spam links are simply ignored by
+injections, auto-generated directories. Most spam links are ignored by
 Google — flag them as **context**, act only when the patterns look like a scheme
 *you* are responsible for or a manual action exists.
 
@@ -90,7 +90,7 @@ Google — flag them as **context**, act only when the patterns look like a sche
 
 - **Broken-backlink reclamation** — find dead URLs on your site that still receive
   inbound links (crawl 404s + a backlink tool), then **301** them to the live
-  equivalent to recover otherwise-lost link equity. High ROI, low effort.
+  equivalent to recover otherwise-lost link equity. Usually quick to do.
 - **One-hop resolution** — ensure inbound links reach the live page in a single
   redirect, not through 302s or multi-redirect chains (see `redirects.md`).
 - **Link-velocity sanity** — sudden mass link **gain** *or* **loss/churn** looks

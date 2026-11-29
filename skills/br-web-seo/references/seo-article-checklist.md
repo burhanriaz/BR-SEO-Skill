@@ -18,8 +18,8 @@ ranks and gets cited by AI. Pairs with `content-and-geo.md` (method),
 11. **Demonstrate experience & expertise** — first-hand observations, specific examples, expert commentary, original analysis.
 12. **Support claims with credible sources** — cite primary/authoritative sources for stats, research, definitions.
 13. **Optimize for entities & semantic coverage** — use relevant entities/terminology to clarify relationships.
-14. **Add strategic internal links** — to supporting content and commercial pages, descriptive anchors.
-15. **Add useful external references** — authoritative links that genuinely help readers verify/understand.
+14. **Add internal links** — to supporting content and commercial pages, descriptive anchors.
+15. **Add useful external references** — authoritative links that help readers verify/understand.
 16. **Structure for easy extraction & AI answers** — definitions, concise answer blocks, descriptive headings, lists, tables, comparisons, self-contained sections. Visible Q&A sections are fine; don't expect FAQ/HowTo rich results (Google no longer shows them).
 17. **Add purposeful visuals** — original screenshots, diagrams, tables, charts that beat text.
 18. **Optimize snippet elements** — strong title tag (~50–60 chars), compelling meta description (~140–160 chars), clean URL, alt text, `Article` structured data with author and `dateModified`.

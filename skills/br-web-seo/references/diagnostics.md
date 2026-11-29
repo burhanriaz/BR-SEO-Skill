@@ -91,9 +91,9 @@ Quick reads from the data:
 - **Other/contributing:** minor factors.
 - **Inconclusive:** keep monitoring; don't change things blindly.
 
-> Meta directives, indexing, link handling and previews all leave traces —
-> gather evidence, then remediate. Record held/uncertain items rather than
-> guessing.
+> Changes to meta directives, indexing, link handling and previews all leave
+> traces in GSC, logs or snapshots. Gather that evidence before you remediate,
+> and record uncertain items as open rather than guessing.
 
 ---
 

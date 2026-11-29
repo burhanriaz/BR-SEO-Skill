@@ -26,7 +26,7 @@ seen. Set directives via `<meta name="robots" content="…">` or the
 - **Per-host:** `robots.txt` applies only to the host that serves it — each
   subdomain (and the `www`/non-`www` and HTTP/HTTPS variants) needs its own.
 - **Not a security control:** a `Disallow`'d URL can still appear in results as a
-  bare URL (no title/snippet) if it's linked elsewhere. To truly hide content, use
+  bare URL (no title/snippet) if it's linked elsewhere. To keep content out of results, use
   authentication/encryption or `noindex` (with crawl allowed) — not `robots.txt`.
 
 ## Rules the audit must enforce

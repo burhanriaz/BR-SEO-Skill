@@ -20,10 +20,9 @@ metadata:
 
 # Web SEO: Audit → Report → Fix (SEO · AEO · AIO · GEO)
 
-Search is no longer just "rank on Google." This skill covers classic SEO,
-Answer Engine Optimization (snippets, voice), AI Optimization (producing content
-with AI) and Generative Engine Optimization (being cited by ChatGPT, Perplexity,
-Gemini and Google AI Overviews). It turns findings into changes precise enough
+This skill covers classic SEO, Answer Engine Optimization (snippets, voice),
+AI Optimization (producing content with AI) and Generative Engine Optimization
+(being cited by ChatGPT, Perplexity, Gemini and Google AI Overviews). It turns findings into changes precise enough
 for another session to apply.
 
 ## Operating modes

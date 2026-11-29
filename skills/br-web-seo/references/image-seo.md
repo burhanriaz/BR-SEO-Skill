@@ -9,12 +9,12 @@ This file is the dedicated image checklist; Core Web Vitals targets live in
 
 | Check | What good looks like |
 |-------|----------------------|
-| **Descriptive filename** | `red-trail-running-shoe.jpg`, not `IMG_4821.jpg` — the filename is a crawl signal. |
+| **Descriptive filename** | `red-trail-running-shoe.jpg`, not `IMG_4821.jpg`. Google uses the filename as a light hint about the subject. |
 | **`alt` text** | Describes the image for screen readers and crawlers; empty `alt=""` only for decorative images. When the image **is a link**, its `alt` acts as the link's anchor text. |
 | **Surrounding context** | Caption, nearby heading, and body text help engines understand the image's subject. |
 | **Image sitemap** | For image-heavy sites, or galleries loaded by JavaScript, add `<image:image><image:loc>` entries (up to 1,000 per `<url>`) so Googlebot discovers them. Only `image:loc` is still supported: `image:caption`, `image:title`, `image:geo_location` and `image:license` were deprecated in 2022. See `sitemaps.md`. |
 | **Crawlable delivery** | Images referenced via standard `<img src>`/`srcset` (or `<picture>`), not background-CSS-only when the image is content. |
-| **Unique, original images** | Original photos/graphics earn image-search and AI-citation value; stock images rarely rank. |
+| **Unique, original images** | Original photos/graphics earn image-search and AI-citation value; a stock photo used on many other sites adds little. |
 
 ## Performance (images are usually the CWV bottleneck)
 
@@ -109,8 +109,8 @@ credentials. Make sure your image pipeline keeps it. To inspect embedded fields:
 
 ## Accessibility & rich results
 
-- Accessible images (meaningful `alt`, sufficient contrast for text-in-image) help
-  users and machines alike.
+- Accessible images (meaningful `alt`, sufficient contrast for text-in-image)
+  serve screen-reader users and give crawlers text to read.
 - Product/recipe/article images that meet Google's image requirements can appear in
   rich results and AI Overviews — pair with the relevant JSON-LD (`Product`,
   `Recipe`, `Article`) from `schema-types.md`.

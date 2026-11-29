@@ -47,7 +47,7 @@ the other.
   answer-first writing (phase 4).
 - **Dual-Ranking Mindset** — treat "rank on Google" and "get cited by AI" as one
   objective with shared tactics (clarity, structure, authority, schema), not two
-  separate projects. This is the spine of the whole roadmap.
+  separate projects.
 
 ## The human layer: working with the team
 

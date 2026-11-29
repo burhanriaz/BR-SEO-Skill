@@ -366,7 +366,7 @@ def build(out, today, drafts=False):
     <article>
       {figure}
       <div class="prose">{content}
-        <div class="cta-box"><h2>Run this check with br-web-seo</h2><p>br-web-seo is a free, open-source Agent Skill that turns Claude, ChatGPT, Codex, Gemini, Copilot or Cursor into an SEO, AEO and GEO auditor, with scored reports delivered as Markdown + PDF.</p><p><a class="btn btn-primary btn-sm" href="{p}#install">Install in one command</a> <a class="btn btn-ghost btn-sm" href="https://github.com/burhanriaz/BR-SEO-Skill">View on GitHub</a></p><p class="logos" aria-label="Works with Claude, ChatGPT, Codex, Gemini, Copilot and Cursor"><svg class="ai" aria-hidden="true"><use href="#ai-claude"/></svg><svg class="ai" aria-hidden="true"><use href="#ai-openai"/></svg><svg class="ai" aria-hidden="true"><use href="#ai-gemini"/></svg><svg class="ai" aria-hidden="true"><use href="#ai-copilot"/></svg><svg class="ai" aria-hidden="true"><use href="#ai-cursor"/></svg></p></div>
+        <div class="cta-box"><h2>Run this check with br-web-seo</h2><p>br-web-seo is a free, open-source Agent Skill for Claude, ChatGPT, Codex, Gemini, Copilot and Cursor. It audits a site or codebase for SEO, AEO and GEO and writes a scored report as Markdown + PDF.</p><p><a class="btn btn-primary btn-sm" href="{p}#install">Install in one command</a> <a class="btn btn-ghost btn-sm" href="https://github.com/burhanriaz/BR-SEO-Skill">View on GitHub</a></p><p class="logos" aria-label="Works with Claude, ChatGPT, Codex, Gemini, Copilot and Cursor"><svg class="ai" aria-hidden="true"><use href="#ai-claude"/></svg><svg class="ai" aria-hidden="true"><use href="#ai-openai"/></svg><svg class="ai" aria-hidden="true"><use href="#ai-gemini"/></svg><svg class="ai" aria-hidden="true"><use href="#ai-copilot"/></svg><svg class="ai" aria-hidden="true"><use href="#ai-cursor"/></svg></p></div>
       </div>
       {pager}
       <section class="related" aria-label="Related articles" style="padding:0"><h2 style="font-size:24px">Related articles</h2><div class="post-list">{related}</div></section>
@@ -390,7 +390,7 @@ def build(out, today, drafts=False):
     clusters = sorted({p["cluster"] for p in posts})
     filters = '<div class="filters" role="group" aria-label="Filter by topic"><button aria-pressed="true" data-tag="">All</button>%s</div>' % "".join(
         '<button aria-pressed="false" data-tag="%s">%s</button>' % (html.escape(c), html.escape(c)) for c in clusters)
-    desc = "Practical guides on technical SEO, AI search (AEO and GEO), content, schema and site audits, from the makers of the br-web-seo Agent Skill."
+    desc = "Guides to technical SEO, AI search (AEO and GEO), content, schema and site audits, from the author of the br-web-seo Agent Skill."
     blog_ld = [{"@context": "https://schema.org", "@type": "Blog", "@id": BASE + "/blog/#blog", "name": "br-web-seo blog",
                 "url": BASE + "/blog/", "description": desc, "publisher": ORG,
                 "blogPost": [{"@type": "BlogPosting", "headline": p["title"][:110], "url": "%s/blog/%s/" % (BASE, p["slug"]),

@@ -18,7 +18,7 @@ needs** before auditing — the tactics and success metrics differ.
 |-----------|-----|-----|-----|-----|
 | **Primary goal** | Rank higher to drive organic traffic | Be chosen as the direct answer in snippets & voice | Use AI to draft, scale and repurpose content | Be cited by search/AI engines in generated answers |
 | **Search focus** | Traditional engines (Google, Bing) | Engines + featured snippets + voice assistants | Supports SEO/AEO/GEO indirectly | Generative AI search (ChatGPT, Perplexity, AI Overviews) |
-| **Content style** | Keyword-driven, comprehensive, evergreen | Concise, factual, structured | Drafted/co-created with AI, refined by humans | Contextual, authoritative, conversational |
+| **Content style** | Keyword-driven, in-depth, evergreen | Concise, factual, structured | Drafted/co-created with AI, refined by humans | Contextual, authoritative, conversational |
 | **Optimization focus** | Off-page, on-page, technical SEO | Concise Q&A content, snippet-friendly formatting, entity structured data | Multi-format repurposing, AI-assisted scaling | Semantic SEO, credibility signals, brand authority |
 | **Users targeted** | People clicking results & browsing | People seeking instant answers | Teams needing scalable multi-channel content | People preferring AI summaries |
 | **Success metrics** | Rankings, traffic, conversions | Snippet presence, voice share, zero-click visibility | Content velocity, cost-per-asset efficiency | AI citations/mentions, referral traffic from AI engines |

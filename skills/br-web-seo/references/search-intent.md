@@ -2,8 +2,8 @@
 
 A finer intent model than the classic four (informational / commercial /
 transactional / navigational). Classify the target query's intent, then match
-**content format** to it. Misreading intent is the most expensive SEO mistake —
-it attracts the wrong visitors.
+**content format** to it. Misreading intent brings the wrong visitors; it is
+mistake #1 in `common-seo-mistakes.md`.
 
 | # | Intent level | User is… | Example query | Best-fit formats |
 |---|--------------|----------|---------------|------------------|
@@ -44,7 +44,7 @@ A 1–2 word head term hides a whole decision process. Map it before writing:
   phases, not just the transactional end.
 - **Two modes of search** (Bing) — "I know exactly what I want" (navigational /
   simple informational → one precise answer page) vs. "I'm working through a
-  process" (multi-iteration → comprehensive hub content). Decide which the query is.
+  process" (multi-iteration → in-depth hub content). Decide which the query is.
 
 ## Tag intent with business value
 
@@ -56,7 +56,7 @@ not just high-volume.
 ## Finding real query phrasings
 
 - **Vocabulary spread** — experts and novices phrase the same need differently
-  (acronym `[nlcs]` vs. `[baseball playoffs]`). Deliberately cover phrasings across
+  (acronym `[nlcs]` vs. `[baseball playoffs]`). Cover phrasings across
   expertise levels.
 - **Autocomplete / PAA mining** — search-box autocomplete and "People Also Ask" are
   fast sources of long-tail and question phrasings.
@@ -68,8 +68,8 @@ not just high-volume.
 
 - Most keywords have tiny volume: Ahrefs' keyword-database studies found ~95% of
   keywords get ≤ 10 searches/month — the demand lives in the long tail, so
-  topical breadth beats chasing a few head terms. Long-tail, conversational
-  phrasing has grown further with AI-style queries.
+  topical breadth beats chasing a few head terms. AI-style queries tend to be
+  longer and more conversational, which adds to the tail.
 - Conductor's 2017 study found users who read early-stage informational content
   from a brand were far likelier to buy from it later (reported as ~131%) —
   supports top-of-funnel investment, but cite it as a dated single study.

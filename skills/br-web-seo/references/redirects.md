@@ -62,13 +62,13 @@ need updating.
 
 Dead URLs on your site that still receive **external** links are leaking earned
 authority. Find them (crawl your 404s + a backlink tool export), then **301** each
-to the best live equivalent. One of the highest-ROI, lowest-effort SEO wins. See
+to the best live equivalent. Usually a quick, low-effort win. See
 `off-page-seo.md`.
 
 ## Site migrations & replatforming
 
 A redesign, CMS change, URL restructure, or domain move is a **migration** —
-plan redirects *before* the switch, or rankings crater.
+plan redirects *before* the switch, or rankings can drop sharply.
 
 1. **Inventory** every old URL: crawl, sitemaps, GSC Performance and Links
    exports, analytics landing pages, server logs, backlink exports. Include
@@ -94,7 +94,7 @@ plan redirects *before* the switch, or rankings crater.
 9. **Keep redirects ≥ 1 year.**
 
 > Cautionary pattern: a replatform that silently renames every URL (and 404s the
-> old ones) can drop a site from page 1 to page 3 overnight.
+> old ones) can cost a site most of its rankings within days.
 
 > Sources: Google Search Central — Redirects and Google Search
 > (developers.google.com/search/docs/crawling-indexing/301-redirects); HTTP status

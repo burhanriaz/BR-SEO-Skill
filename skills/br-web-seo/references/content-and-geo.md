@@ -34,22 +34,22 @@ if asked.
 - **Headings:** H2 for main sections, H3 for sub-points; one H1 per page.
 - **Meta title:** ~50–60 chars, primary keyword near the front, brand at end,
   unique per page.
-- **Meta description:** ~140–160 chars, compelling, keyword used naturally,
+- **Meta description:** ~140–160 chars, says what the page offers, keyword used naturally,
   unique per page.
 - **Internal links:** only contextually relevant targets; natural, descriptive
   anchor text (see `references/internal-linking.md`).
-- **Quality:** useful, accurate, comprehensive, readable — satisfy the intent
-  better than the current top results.
+- **Quality:** useful, accurate, readable, and complete enough to satisfy the
+  intent better than the current top results.
 
 ### Readability metrics (measure, don't eyeball)
 
-Score drafts on concrete readability signals, not just keyword presence — easier
-reading lifts engagement and extraction:
+Score drafts on concrete readability signals, not just keyword presence. Text
+that is easy to read is also easier for engines to quote:
 
 - **Flesch Reading Ease** — aim for a score appropriate to the audience (higher =
   easier); most web content targets ~60+.
 - **Passive voice** — keep the share of passive sentences low.
-- **Transition words** — a healthy proportion aids flow and scannability.
+- **Transition words** — use enough to make the link between sentences clear.
 - **Sentence & paragraph length** — favor short sentences and short paragraphs;
   flag long run-ons and walls of text.
 
@@ -131,9 +131,9 @@ and Google AI Overviews (GEO).
 
 ### Groundability — the mechanism behind citations
 
-AI answers increasingly **ground** their output against a fresh search index and
-attribute sources (e.g. Bing's model fact-checks LLM output against the live
-index). The content that earns attribution is content an engine can *ground*:
+AI search engines **ground** their output against a fresh search index and
+attribute sources (e.g. Bing describes checking its model's answers against the
+live index). The content that earns attribution is content an engine can *ground*:
 indexed, factual, current, and unambiguous. Make claims verifiable — explicit
 numbers, dates, named entities, and primary-source citations — so your page is the
 thing the model can safely cite.
@@ -142,9 +142,9 @@ thing the model can safely cite.
 
 LLM-generated answers are weakest on **real-time and high-stakes** queries:
 product **pricing**, **directions**, **weather** and other live data, **news**,
-**sports scores**, and **YMYL** (your-money-your-life) topics. These are exactly
-where fresh, authoritative, well-structured web content wins the click and the
-citation — prioritize them.
+**sports scores**, and **YMYL** (your-money-your-life) topics. Fresh,
+authoritative, well-structured web content has the best chance of winning the
+click and the citation on these queries, so prioritize them.
 
 ### Always verify AI-generated content
 

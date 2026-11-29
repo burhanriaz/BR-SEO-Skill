@@ -93,7 +93,7 @@ Many sites "allow" AI bots in robots.txt but block them at the edge. Check:
   From 15 Sep 2026, **new** domains default to blocking Training and Agent on
   pages that show ads; blocking Training can also hit multi-purpose crawlers.
   Older settings ("Block AI bots", Bot Fight Mode, managed robots.txt) may still
-  be on. Confirm what the dashboard actually does.
+  be on. Check in the dashboard what is blocked today.
 - **Other CDNs/WAFs** (Akamai, Fastly, AWS WAF, Vercel, Sucuri, Wordfence):
   look for "AI crawler", "bot score" or challenge rules.
 - **JS challenges / CAPTCHAs** block every agent, including user-triggered ones —

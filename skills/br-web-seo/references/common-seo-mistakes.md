@@ -9,8 +9,8 @@ usually rank as 🔴/🟠 findings.
 | 1 | **Targeting the wrong search intent** | Traffic without customers; attracts non-buyers, wasted spend | Align to intent — analyze SERPs, match content to each buyer-journey stage (see `search-intent.md`) |
 | 2 | **Ignoring indexability & crawl issues** | Valuable pages blocked, re-indexed late, or undiscoverable | Fix technical barriers — audit crawl access, robots directives, canonicals, internal links |
 | 3 | **Publishing overlapping / competing content** | Fragmented visibility; cannibalization dilutes relevance | Consolidate or differentiate — merge, or clearly distinguish each page's intent |
-| 4 | **Weak internal linking** | Even strong pages under-rank and get too little traffic | Build strategic internal links from relevant, high-authority pages with descriptive anchors (see `internal-linking.md`) |
-| 5 | **Neglecting high-intent commercial pages** | Money/service pages lose to competitors; mixed leads & revenue | Optimize money pages — clear value props, credibility, internal links |
+| 4 | **Weak internal linking** | Even strong pages under-rank and get too little traffic | Add internal links from relevant, high-authority pages with descriptive anchors (see `internal-linking.md`) |
+| 5 | **Neglecting high-intent commercial pages** | Money/service pages lose to competitors; missed leads & revenue | Optimize money pages — clear value props, credibility, internal links |
 | 6 | **Ignoring content decay** | Declining organic performance as content ages | Refresh strategically — update info, add depth/relevance, strengthen internal links |
 | 7 | **Poor conversion optimization** | Lost customers; visitors leave without acting | Improve the conversion path — stronger CTAs, UX, trust signals, less friction |
 | 8 | **Measuring rankings instead of revenue** | Misallocated time & budget chasing vanity rankings | Track business outcomes — leads, conversions, revenue alongside rankings/impressions |
@@ -31,7 +31,7 @@ Anti-patterns to flag during an audit, grouped by area → the corrected practic
 
 **Content**
 1. Chasing exact-match keywords → map intent; build deeper reference-grade pages.
-2. Publishing dozens of thin posts weekly → ship fewer comprehensive pieces; update monthly.
+2. Publishing dozens of thin posts weekly → ship fewer, more complete pieces; update monthly.
 3. Writing for bots → write plain-English answers, facts, steps, sources.
 4. Mass AI content with no review → human-led, expert-reviewed, with bylines.
 5. Clickbait titles that don't match content → clear titles + a 50–60-word answer up top.
@@ -82,7 +82,7 @@ Anti-patterns to flag during an audit, grouped by area → the corrected practic
   backlinks looks manipulative. Don't buy bursts of links; investigate sudden drops
   (lost referrer, negative SEO) rather than ignoring them.
 - **Keyword-density targets** → "hit 1–2% / mention the keyword N times" is
-  deprecated thinking. Write for intent and entities; measure readability, not
+  outdated advice. Write for intent and entities; measure readability, not
   density.
 - **Buying aged/expired domains for their authority** → an explicit Google
   spam-policy violation (expired-domain abuse). Build authority by earning links.

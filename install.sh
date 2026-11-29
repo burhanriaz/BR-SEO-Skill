@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# br-web-seo installer — macOS / Linux / Git Bash / WSL
+# br-web-seo installer for macOS, Linux, Git Bash and WSL
 #
 # Installs the br-web-seo Agent Skill (a folder with SKILL.md) into the skills
 # directory of one or more AI coding agents, at project or user (global) scope,

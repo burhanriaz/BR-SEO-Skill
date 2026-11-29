@@ -1,9 +1,11 @@
 # Security Policy
 
 `br-web-seo` is an Agent Skill: Markdown instructions, two installer scripts
-(`install.sh`, `install.ps1`) and one local Python exporter
-(`skills/br-web-seo/scripts/export_report.py`). It runs inside AI agents that can read
-web pages, run commands and edit code, so we take security reports seriously.
+(`install.sh`, `install.ps1`) and three local Python scripts in
+`skills/br-web-seo/scripts/` (the `seo_check.py` evidence collector, the
+`export_report.py` exporter and the `validate_skill.py` repository linter). It
+runs inside AI agents that can read web pages, run commands and edit code, so
+a flaw in it can reach the machine the agent runs on.
 
 ## Supported versions
 
@@ -49,7 +51,9 @@ ship a fix before you disclose publicly.
   folder, unsafe temp-file handling, or downloading from anywhere other than
   this repository.
 - **The exporter.** Code execution, file overwrite outside the output folder,
-  or unsafe HTML / Office XML produced from a malicious Markdown report.
+  or unsafe HTML or PDF output produced from a malicious Markdown report.
+- **The evidence collector.** A way around `seo_check.py`'s private-address
+  guard.
 - **Skill instructions** that would lead an agent to take a destructive or
   outward-facing action (deploys, publishing, deleting) without asking the user.
 
@@ -73,6 +77,10 @@ ship a fix before you disclose publicly.
 - **No network calls from the exporter.** `export_report.py` uses only the
   Python standard library. It reads one Markdown file and writes files to the
   output folder. For PDFs it starts a local headless browser against that file.
+- **The collector stays on public addresses.** `seo_check.py` requests the site
+  you point it at, plus the redirect and canonical targets that site names, and
+  refuses private, loopback and link-local addresses unless you pass
+  `--allow-private`.
 - **Installers only copy files.** They clone this repository (or download its
   archive), copy the `skills/br-web-seo/` folder, and remove their temp folder. They
   don't change shell profiles, PATH or agent settings. Read them before

@@ -4,7 +4,7 @@ Programmatic SEO means generating many pages from **one template + a dataset**
 (e.g. "<tool> integrations with <app>", "<cost> in <city>", "<currency A> to
 <currency B>"). Done well it serves thousands of real long-tail queries. Done
 badly it is exactly what Google's spam policies call **scaled content abuse** or
-**doorway abuse** — and the penalty usually hits the whole site, not only the
+**doorway abuse**, and the damage can reach the whole site, not only the
 generated pages.
 
 Rule of thumb: **each page must answer a real query with information the user

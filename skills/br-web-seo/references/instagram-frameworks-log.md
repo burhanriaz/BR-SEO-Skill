@@ -1,6 +1,6 @@
 # Instagram Framework Log — @faizaparwezofficial
 
-Running extraction of SEO frameworks from the profile's posts, read one by one.
+Running log of SEO frameworks taken from the profile's posts, read one by one.
 Each entry: post title → key framework → where it feeds the skill. Status tracks
 the exhaustive read-through.
 

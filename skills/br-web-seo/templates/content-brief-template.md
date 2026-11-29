@@ -61,7 +61,7 @@ H1: <…>
   H2: <comparison table / steps / examples>
   H2: FAQ
     H3: <question> 
-  Conclusion + CTA
+  Closing: next step + CTA
 ```
 
 ## 6. What the top results cover — and the gap

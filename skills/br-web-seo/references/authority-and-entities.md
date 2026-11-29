@@ -7,7 +7,7 @@ Perplexity, AI Overviews).
 
 ## Topical authority (content clusters)
 
-- Cover a topic **comprehensively**, not one keyword at a time.
+- Cover a topic **and its subtopics**, not one keyword at a time.
 - Build **hub-and-spoke clusters**: a pillar page per topic + spoke pages per
   subtopic, interlinked both ways (see `internal-linking.md`).
 - Map **search intent across Google *and* AI engines together** — the same topic
@@ -55,8 +55,8 @@ Perplexity, AI Overviews).
   cites matters as much as the link itself.
 - **Digital PR:** publish original data/research so journalists and LLMs quote
   you as a source; pursue expert quotes, data studies, and authoritative features.
-- Mix link methods responsibly (editorial, digital PR, partnerships); avoid
-  spammy/paid schemes that risk penalties.
+- Mix link methods (editorial, digital PR, partnerships); avoid spammy or
+  paid schemes that risk penalties.
 - Build the brand's **AI footprint**: consistent presence across the web so LLMs
   encounter and trust the entity repeatedly.
 

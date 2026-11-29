@@ -32,7 +32,7 @@ Use whatever the user has; record the source of every number.
 Write 5–20 seed terms from: the products/services, the problems they solve, the
 audience's job titles, competitor category names, and the site's top GSC
 queries. Ask the user for anything business-specific you can't infer (margins,
-what they actually sell, which markets).
+what they sell, which markets).
 
 ## Step 2 — Expand
 
@@ -53,7 +53,7 @@ Keep everything in one sheet: `keyword, source, volume, difficulty, notes`.
 
 Drop or tag each keyword through four gates, in order:
 
-1. **Relevance** — could a page on this site genuinely satisfy it? If no → drop.
+1. **Relevance** — could a page on this site satisfy it? If no → drop.
 2. **Intent** — classify with the 6 levels in `search-intent.md`. Check the live
    SERP for the top candidates; the SERP's page types beat your guess.
 3. **Demand** — volume (any tool) or GSC impressions. Zero-volume questions stay
@@ -92,7 +92,7 @@ queries, it treats them as one topic.
    primary) rather than chaining (A~B, B~C, so A~C) — chaining creates bloated
    clusters that merge distinct intents.
 
-> Thresholds of 3–4 out of 10 are a widely used starting point; tighten to 5+
+> Thresholds of 3–4 out of 10 are a common starting point; tighten to 5+
 > for very competitive head terms, loosen to 3 for small niches with sparse SERPs.
 > Without SERP data, cluster by intent + meaning and mark the cluster
 > **UNVERIFIED (no SERP overlap check)**.

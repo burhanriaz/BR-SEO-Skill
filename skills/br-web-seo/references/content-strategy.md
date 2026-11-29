@@ -98,7 +98,8 @@ Output table: `URL | Clicks 12m | Δ YoY | Impr. | Avg pos | Ref. domains | Conv
 ## C — Comparison & alternatives pages
 
 Formats: **"X vs Y"**, **"X alternatives"**, **"best [category] (for [audience])"**.
-These rank and get cited by AI heavily — and are where honesty is tested.
+These pages often rank well and get cited in AI answers, so errors and bias in
+them do real damage.
 
 **Structure**
 
@@ -120,7 +121,7 @@ values, with an "as of <date>" note and a link to each vendor's source.
 - Include real weaknesses of **your own** product and real strengths of others.
 - Don't invent tests, ratings, or "hands-on" experience you didn't have.
 - Name competitors accurately; no trademark tricks or misleading lookalikes.
-- "Best" lists include options you don't profit from where they're genuinely good.
+- "Best" lists include good options you don't profit from.
 
 **Disclosure:** state clearly near the top if you make one of the products or earn
 affiliate commission; mark affiliate links `rel="sponsored"`.

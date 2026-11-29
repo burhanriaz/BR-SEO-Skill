@@ -385,7 +385,7 @@ When the event is postponed or cancelled, keep `startDate`, change `eventStatus`
    Breadcrumbs, Videos, Events, Profile page, Discussion forum, Review snippets,
    and others): watch for errors and warnings after a deploy. Fix errors before
    warnings. Use "Validate fix" once it is shipped.
-5. **Cross-check with visible content**: a simple diff of JSON-LD values against
+5. **Cross-check with visible content**: a diff of JSON-LD values against
    the rendered text (price, rating count, dates) catches drift that validators
    miss.
 

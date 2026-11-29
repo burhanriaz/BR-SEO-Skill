@@ -2,7 +2,7 @@
 
 A sitemap is a **discovery hint**: it lists the URLs you want crawled and
 indexed. It doesn't force indexing and it doesn't override robots.txt,
-`noindex` or canonicals. A clean sitemap is a strong, cheap signal. A dirty one
+`noindex` or canonicals. A clean sitemap is cheap to keep and helps discovery. A dirty one
 (redirects, 404s, non-canonicals) teaches engines to trust it less and hides real
 indexing problems in Search Console.
 
@@ -208,7 +208,7 @@ sitemaps and Search Console for Google.
 2. On publish, update or delete, send
    `GET https://api.indexnow.org/indexnow?url={encoded-url}&key={key}`, or POST
    a JSON body with `host`, `key` and `urlList` (up to 10,000 URLs).
-3. Only submit URLs that actually changed. It complements a sitemap and doesn't
+3. Only submit URLs that changed. It complements a sitemap and doesn't
    replace one. Plugins exist for WordPress (Bing/Yoast/Rank Math) and most CDNs
    (Cloudflare Crawler Hints).
 

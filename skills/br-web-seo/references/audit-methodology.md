@@ -47,12 +47,12 @@ diagnosis & drift monitoring → `diagnostics.md`.
 | Check | What good looks like |
 |-------|----------------------|
 | `<title>` | Present, unique per page, ~50–60 chars, primary keyword near front, brand at end. |
-| `<meta name="description">` | Present, unique, ~140–160 chars, compelling, includes keyword naturally. |
+| `<meta name="description">` | Present, unique, ~140–160 chars, says what the page offers, includes keyword naturally. |
 | `<h1>` | Exactly one per page, describes the page, not empty. |
 | Heading hierarchy | Logical `h1 → h2 → h3`, no skipped levels used purely for styling. |
 | Content quality | Substantive, unique (not duplicated across URLs), matches search intent, no keyword stuffing. |
 | Image `alt` | Descriptive `alt` on content images; empty `alt=""` on decorative ones. When an image **is a link**, its `alt` is treated like the link's anchor text — write it that way. |
-| Image filenames | Descriptive, hyphenated filenames (`red-running-shoes.jpg`, not `IMG_1234.jpg`) — the filename is a crawl signal. |
+| Image filenames | Descriptive, hyphenated filenames (`red-running-shoes.jpg`, not `IMG_1234.jpg`). Google uses the filename as a light hint about the image. |
 | Internal linking | Descriptive anchor text (not "click here"); important pages reachable in few clicks; no orphan pages. |
 | Outbound links | Intentional `rel="nofollow"`/`sponsored`/`ugc` where appropriate. |
 | `lang` attribute | `<html lang="…">` set correctly. |
@@ -74,7 +74,7 @@ Measure on mobile; use lab (Lighthouse) and, if available, field data (CrUX).
 | Metric / check | Target |
 |----------------|--------|
 | LCP (Largest Contentful Paint) | ≤ 2.5s. Preload the LCP image/font; avoid lazy-loading above-the-fold hero. |
-| CLS (Cumulative Layout Shift) | ≤ 0.1. Set `width`/`height` or `aspect-ratio` on media; reserve ad/embbed space. |
+| CLS (Cumulative Layout Shift) | ≤ 0.1. Set `width`/`height` or `aspect-ratio` on media; reserve ad/embed space. |
 | INP (Interaction to Next Paint) | ≤ 200ms. Break up long tasks, defer non-critical JS. |
 | Image optimization | Modern formats (WebP/AVIF), responsive `srcset`/`sizes`, correct dimensions, lazy-load below the fold. |
 | Render-blocking resources | Minimize blocking CSS/JS; inline critical CSS; `defer`/`async` scripts. |
@@ -82,7 +82,7 @@ Measure on mobile; use lab (Lighthouse) and, if available, field data (CrUX).
 | Fonts | `font-display: swap`; preload key fonts; subset where possible. |
 | Bundle size | No unused JS/CSS shipped; code-split large routes. |
 
-## 5. Mobile & accessibility (SEO-adjacent, ranking factors)
+## 5. Mobile & accessibility (SEO-adjacent)
 
 | Check | What good looks like |
 |-------|----------------------|

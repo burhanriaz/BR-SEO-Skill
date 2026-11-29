@@ -24,7 +24,7 @@ needs its own URL.
 
 - **`hreflang` annotations** — declare each page's language and (optionally) region
   so engines serve the right locale and don't treat translations as duplicates.
-  Must be **reciprocal** (every alternate references the others) and include a
+  Must be **reciprocal** (every alternate references the others) and should include an
   `x-default`. Mismatched/one-way hreflang is the most common failure.
 - **Avoid cross-locale duplicate content** — near-identical pages for `en-US`,
   `en-GB`, `en-AU` need hreflang to disambiguate, or they cannibalize. Google
@@ -144,7 +144,7 @@ Quantify the opportunity per market before investing:
    cost of localization + local link building.
 
 Sequence markets by projected ROI; build out the highest first. International link
-building (earning links from in-market, in-language sites) compounds the structural
+building (earning links from in-market, in-language sites) adds to the structural
 signals above.
 
 ## Verdict rubric (per page set and sitewide)
