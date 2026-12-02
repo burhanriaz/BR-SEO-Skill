@@ -284,5 +284,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "finding-and-fixing-orphan-pages": {
+  "id": "cover:finding-and-fixing-orphan-pages",
+  "file": "finding-and-fixing-orphan-pages.jpg",
+  "alt": "Cover card: Finding and fixing orphan pages",
+  "query": "",
+  "title": "Finding and fixing orphan pages",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "install-br-web-seo-in-claude-code-codex-gemini-cli-copilot-or-cursor": {
+  "id": "cover:install-br-web-seo-in-claude-code-codex-gemini-cli-copilot-or-cursor",
+  "file": "install-br-web-seo-in-claude-code-codex-gemini-cli-copilot-or-cursor.jpg",
+  "alt": "Cover card: Install br-web-seo in Claude Code, Codex, Gemini CLI, Copilot or Cursor",
+  "query": "",
+  "title": "Install br-web-seo in Claude Code, Codex, Gemini CLI, Copilot or Cursor",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "noindex-vs-robots-txt-disallow-which-one-to-use-and-why-mixing-them-fails": {
+  "id": "cover:noindex-vs-robots-txt-disallow-which-one-to-use-and-why-mixing-them-fails",
+  "file": "noindex-vs-robots-txt-disallow-which-one-to-use-and-why-mixing-them-fails.jpg",
+  "alt": "Cover card: noindex vs robots.txt disallow: which one to use and why mixing them fails",
+  "query": "",
+  "title": "noindex vs robots.txt disallow: which one to use and why mixing them fails",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
