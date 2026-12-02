@@ -105,6 +105,8 @@ Repeat this block per item.
 | Astro | `<head>` in layout | `public/robots.txt` | `@astrojs/sitemap` | |
 | Plain HTML | per-file `<head>` | `/robots.txt` | hand-written/generated `sitemap.xml` | |
 | React/Vite SPA | `react-helmet-async` + **SSR/prerender** | `public/robots.txt` | build-time script | CSR-only content may not index — flag if SSR needed. Canonical and robots meta must be in the served HTML, not added by JS. |
+| Nuxt 3 | `useHead` / `useSeoMeta` in `app.vue` or page components | `@nuxtjs/robots` module or `public/robots.txt` | `@nuxtjs/sitemap` module | Verify production indexing settings; robots module may disable indexing on non-production environments. |
+| SvelteKit | `<svelte:head>` in page/layout components | `static/robots.txt` | `src/routes/sitemap.xml/+server.js` (GET endpoint) | SSR/prerender HTML for SEO; `ssr = false` leaves an empty shell, and dynamic routes may need explicit prerender entries. |
 
 ---
 
