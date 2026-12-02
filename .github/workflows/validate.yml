@@ -26,7 +26,8 @@ jobs:
 
       - name: Compile scripts
         run: python -m py_compile "$SKILL"/scripts/*.py
-
+      - name: Run unit tests
+        run: python -m unittest discover -s tests
       - name: Export the sample report (exactly .md + .pdf)
         run: |
           python "$SKILL/scripts/export_report.py" "$SKILL/templates/examples/sample-audit-report.md" -o /tmp/out
