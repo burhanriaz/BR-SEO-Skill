@@ -323,5 +323,83 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "ai-crawlers-explained-gptbot-claudebot-perplexitybot-and-friends": {
+  "id": "cover:ai-crawlers-explained-gptbot-claudebot-perplexitybot-and-friends",
+  "file": "ai-crawlers-explained-gptbot-claudebot-perplexitybot-and-friends.jpg",
+  "alt": "Cover card: AI crawlers explained: GPTBot, ClaudeBot, PerplexityBot and friends",
+  "query": "",
+  "title": "AI crawlers explained: GPTBot, ClaudeBot, PerplexityBot and friends",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "article-and-blogposting-schema-done-right": {
+  "id": "cover:article-and-blogposting-schema-done-right",
+  "file": "article-and-blogposting-schema-done-right.jpg",
+  "alt": "Cover card: Article and BlogPosting schema done right",
+  "query": "",
+  "title": "Article and BlogPosting schema done right",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "cumulative-layout-shift-stop-your-page-from-jumping": {
+  "id": "cover:cumulative-layout-shift-stop-your-page-from-jumping",
+  "file": "cumulative-layout-shift-stop-your-page-from-jumping.jpg",
+  "alt": "Cover card: Cumulative Layout Shift: stop your page from jumping",
+  "query": "",
+  "title": "Cumulative Layout Shift: stop your page from jumping",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "how-to-write-a-content-brief-writers-can-actually-use": {
+  "id": "cover:how-to-write-a-content-brief-writers-can-actually-use",
+  "file": "how-to-write-a-content-brief-writers-can-actually-use.jpg",
+  "alt": "Cover card: How to write a content brief writers can actually use",
+  "query": "",
+  "title": "How to write a content brief writers can actually use",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "nap-consistency-and-citations-does-it-still-matter": {
+  "id": "cover:nap-consistency-and-citations-does-it-still-matter",
+  "file": "nap-consistency-and-citations-does-it-still-matter.jpg",
+  "alt": "Cover card: NAP consistency and citations: does it still matter?",
+  "query": "",
+  "title": "NAP consistency and citations: does it still matter?",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "using-br-web-seo-in-chatgpt-claude-ai-and-gemini": {
+  "id": "cover:using-br-web-seo-in-chatgpt-claude-ai-and-gemini",
+  "file": "using-br-web-seo-in-chatgpt-claude-ai-and-gemini.jpg",
+  "alt": "Cover card: Using br-web-seo in ChatGPT, Claude.ai and Gemini",
+  "query": "",
+  "title": "Using br-web-seo in ChatGPT, Claude.ai and Gemini",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
