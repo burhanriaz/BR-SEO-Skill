@@ -401,5 +401,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "anchor-text-best-practices-for-internal-and-external-links": {
+  "id": "cover:anchor-text-best-practices-for-internal-and-external-links",
+  "file": "anchor-text-best-practices-for-internal-and-external-links.jpg",
+  "alt": "Cover card: Anchor text best practices for internal and external links",
+  "query": "",
+  "title": "Anchor text best practices for internal and external links",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "javascript-seo-making-react-vue-and-next-js-sites-crawlable": {
+  "id": "cover:javascript-seo-making-react-vue-and-next-js-sites-crawlable",
+  "file": "javascript-seo-making-react-vue-and-next-js-sites-crawlable.jpg",
+  "alt": "Cover card: JavaScript SEO: making React, Vue and Next.js sites crawlable",
+  "query": "",
+  "title": "JavaScript SEO: making React, Vue and Next.js sites crawlable",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "should-you-block-ai-crawlers-a-decision-framework": {
+  "id": "cover:should-you-block-ai-crawlers-a-decision-framework",
+  "file": "should-you-block-ai-crawlers-a-decision-framework.jpg",
+  "alt": "Cover card: Should you block AI crawlers? A decision framework",
+  "query": "",
+  "title": "Should you block AI crawlers? A decision framework",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
