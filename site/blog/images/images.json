@@ -479,5 +479,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "link-intersect-find-sites-that-link-to-competitors-but-not-you": {
+  "id": "cover:link-intersect-find-sites-that-link-to-competitors-but-not-you",
+  "file": "link-intersect-find-sites-that-link-to-competitors-but-not-you.jpg",
+  "alt": "Cover card: Link intersect: find sites that link to competitors but not you",
+  "query": "",
+  "title": "Link intersect: find sites that link to competitors but not you",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "service-area-businesses-local-seo-without-a-storefront": {
+  "id": "cover:service-area-businesses-local-seo-without-a-storefront",
+  "file": "service-area-businesses-local-seo-without-a-storefront.jpg",
+  "alt": "Cover card: Service area businesses: local SEO without a storefront",
+  "query": "",
+  "title": "Service area businesses: local SEO without a storefront",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "the-seo-health-score-how-a-0-100-score-with-caps-works": {
+  "id": "cover:the-seo-health-score-how-a-0-100-score-with-caps-works",
+  "file": "the-seo-health-score-how-a-0-100-score-with-caps-works.jpg",
+  "alt": "Cover card: The SEO health score: how a 0-100 score with caps works",
+  "query": "",
+  "title": "The SEO health score: how a 0-100 score with caps works",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
