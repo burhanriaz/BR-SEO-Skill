@@ -518,5 +518,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "content-pruning-keep-refresh-consolidate-or-remove": {
+  "id": "cover:content-pruning-keep-refresh-consolidate-or-remove",
+  "file": "content-pruning-keep-refresh-consolidate-or-remove.jpg",
+  "alt": "Cover card: Content pruning: keep, refresh, consolidate or remove",
+  "query": "",
+  "title": "Content pruning: keep, refresh, consolidate or remove",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "llms-txt-what-it-is-and-whether-you-need-one": {
+  "id": "cover:llms-txt-what-it-is-and-whether-you-need-one",
+  "file": "llms-txt-what-it-is-and-whether-you-need-one.jpg",
+  "alt": "Cover card: llms.txt: what it is and whether you need one",
+  "query": "",
+  "title": "llms.txt: what it is and whether you need one",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "redirect-chains-and-loops-how-to-find-and-fix-them": {
+  "id": "cover:redirect-chains-and-loops-how-to-find-and-fix-them",
+  "file": "redirect-chains-and-loops-how-to-find-and-fix-them.jpg",
+  "alt": "Cover card: Redirect chains and loops: how to find and fix them",
+  "query": "",
+  "title": "Redirect chains and loops: how to find and fix them",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
