@@ -557,5 +557,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "image-seo-and-performance-formats-sizing-and-lazy-loading": {
+  "id": "cover:image-seo-and-performance-formats-sizing-and-lazy-loading",
+  "file": "image-seo-and-performance-formats-sizing-and-lazy-loading.jpg",
+  "alt": "Cover card: Image SEO and performance: formats, sizing and lazy loading",
+  "query": "",
+  "title": "Image SEO and performance: formats, sizing and lazy loading",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "localbusiness-schema-fields-that-matter-for-local-search": {
+  "id": "cover:localbusiness-schema-fields-that-matter-for-local-search",
+  "file": "localbusiness-schema-fields-that-matter-for-local-search.jpg",
+  "alt": "Cover card: LocalBusiness schema: fields that matter for local search",
+  "query": "",
+  "title": "LocalBusiness schema: fields that matter for local search",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "location-pages-that-arent-doorway-pages": {
+  "id": "cover:location-pages-that-arent-doorway-pages",
+  "file": "location-pages-that-arent-doorway-pages.jpg",
+  "alt": "Cover card: Location pages that aren't doorway pages",
+  "query": "",
+  "title": "Location pages that aren't doorway pages",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
