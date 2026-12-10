@@ -596,5 +596,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "301-vs-302-vs-307-vs-308-choosing-the-right-redirect": {
+  "id": "cover:301-vs-302-vs-307-vs-308-choosing-the-right-redirect",
+  "file": "301-vs-302-vs-307-vs-308-choosing-the-right-redirect.jpg",
+  "alt": "Cover card: 301 vs 302 vs 307 vs 308: choosing the right redirect",
+  "query": "",
+  "title": "301 vs 302 vs 307 vs 308: choosing the right redirect",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "backlink-audits-what-to-look-for-and-what-to-ignore": {
+  "id": "cover:backlink-audits-what-to-look-for-and-what-to-ignore",
+  "file": "backlink-audits-what-to-look-for-and-what-to-ignore.jpg",
+  "alt": "Cover card: Backlink audits: what to look for and what to ignore",
+  "query": "",
+  "title": "Backlink audits: what to look for and what to ignore",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "writing-seo-fix-reports-a-developer-or-ai-can-implement": {
+  "id": "cover:writing-seo-fix-reports-a-developer-or-ai-can-implement",
+  "file": "writing-seo-fix-reports-a-developer-or-ai-can-implement.jpg",
+  "alt": "Cover card: Writing SEO fix reports a developer (or AI) can implement",
+  "query": "",
+  "title": "Writing SEO fix reports a developer (or AI) can implement",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
