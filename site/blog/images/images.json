@@ -635,5 +635,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "breadcrumblist-schema-and-how-breadcrumbs-appear-in-google": {
+  "id": "cover:breadcrumblist-schema-and-how-breadcrumbs-appear-in-google",
+  "file": "breadcrumblist-schema-and-how-breadcrumbs-appear-in-google.jpg",
+  "alt": "Cover card: BreadcrumbList schema and how breadcrumbs appear in Google",
+  "query": "",
+  "title": "BreadcrumbList schema and how breadcrumbs appear in Google",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "keyword-cannibalization-find-it-and-fix-it": {
+  "id": "cover:keyword-cannibalization-find-it-and-fix-it",
+  "file": "keyword-cannibalization-find-it-and-fix-it.jpg",
+  "alt": "Cover card: Keyword cannibalization: find it and fix it",
+  "query": "",
+  "title": "Keyword cannibalization: find it and fix it",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "writing-answer-first-content-that-ai-engines-quote": {
+  "id": "cover:writing-answer-first-content-that-ai-engines-quote",
+  "file": "writing-answer-first-content-that-ai-engines-quote.jpg",
+  "alt": "Cover card: Writing answer-first content that AI engines quote",
+  "query": "",
+  "title": "Writing answer-first content that AI engines quote",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
