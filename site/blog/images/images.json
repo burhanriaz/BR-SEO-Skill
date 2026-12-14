@@ -752,5 +752,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "content-decay-spot-falling-pages-before-traffic-disappears": {
+  "id": "cover:content-decay-spot-falling-pages-before-traffic-disappears",
+  "file": "content-decay-spot-falling-pages-before-traffic-disappears.jpg",
+  "alt": "Cover card: Content decay: spot falling pages before traffic disappears",
+  "query": "",
+  "title": "Content decay: spot falling pages before traffic disappears",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "review-and-aggregaterating-rules-avoid-self-serving-markup": {
+  "id": "cover:review-and-aggregaterating-rules-avoid-self-serving-markup",
+  "file": "review-and-aggregaterating-rules-avoid-self-serving-markup.jpg",
+  "alt": "Cover card: Review and AggregateRating rules: avoid self-serving markup",
+  "query": "",
+  "title": "Review and AggregateRating rules: avoid self-serving markup",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "third-party-scripts-the-hidden-core-web-vitals-killer": {
+  "id": "cover:third-party-scripts-the-hidden-core-web-vitals-killer",
+  "file": "third-party-scripts-the-hidden-core-web-vitals-killer.jpg",
+  "alt": "Cover card: Third-party scripts: the hidden Core Web Vitals killer",
+  "query": "",
+  "title": "Third-party scripts: the hidden Core Web Vitals killer",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
