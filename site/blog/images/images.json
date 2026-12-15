@@ -791,5 +791,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "catching-seo-regressions-between-releases-with-drift-checks": {
+  "id": "cover:catching-seo-regressions-between-releases-with-drift-checks",
+  "file": "catching-seo-regressions-between-releases-with-drift-checks.jpg",
+  "alt": "Cover card: Catching SEO regressions between releases with drift checks",
+  "query": "",
+  "title": "Catching SEO regressions between releases with drift checks",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "digital-pr-for-seo-earning-links-with-data-and-stories": {
+  "id": "cover:digital-pr-for-seo-earning-links-with-data-and-stories",
+  "file": "digital-pr-for-seo-earning-links-with-data-and-stories.jpg",
+  "alt": "Cover card: Digital PR for SEO: earning links with data and stories",
+  "query": "",
+  "title": "Digital PR for SEO: earning links with data and stories",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "hreflang-explained-with-examples": {
+  "id": "cover:hreflang-explained-with-examples",
+  "file": "hreflang-explained-with-examples.jpg",
+  "alt": "Cover card: hreflang explained with examples",
+  "query": "",
+  "title": "hreflang explained with examples",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
