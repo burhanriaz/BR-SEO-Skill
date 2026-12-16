@@ -830,5 +830,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "entity-seo-help-search-engines-and-llms-understand-your-brand": {
+  "id": "cover:entity-seo-help-search-engines-and-llms-understand-your-brand",
+  "file": "entity-seo-help-search-engines-and-llms-understand-your-brand.jpg",
+  "alt": "Cover card: Entity SEO: help search engines and LLMs understand your brand",
+  "query": "",
+  "title": "Entity SEO: help search engines and LLMs understand your brand",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "information-gain-how-to-beat-the-pages-already-ranking": {
+  "id": "cover:information-gain-how-to-beat-the-pages-already-ranking",
+  "file": "information-gain-how-to-beat-the-pages-already-ranking.jpg",
+  "alt": "Cover card: Information gain: how to beat the pages already ranking",
+  "query": "",
+  "title": "Information gain: how to beat the pages already ranking",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "soft-404-errors-what-they-are-and-how-to-fix-them": {
+  "id": "cover:soft-404-errors-what-they-are-and-how-to-fix-them",
+  "file": "soft-404-errors-what-they-are-and-how-to-fix-them.jpg",
+  "alt": "Cover card: Soft 404 errors: what they are and how to fix them",
+  "query": "",
+  "title": "Soft 404 errors: what they are and how to fix them",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
