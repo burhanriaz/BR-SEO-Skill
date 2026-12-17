@@ -869,5 +869,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "event-schema-after-the-2025-changes": {
+  "id": "cover:event-schema-after-the-2025-changes",
+  "file": "event-schema-after-the-2025-changes.jpg",
+  "alt": "Cover card: Event schema after the 2025 changes",
+  "query": "",
+  "title": "Event schema after the 2025 changes",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "hreflang-errors-how-to-validate-and-fix-them": {
+  "id": "cover:hreflang-errors-how-to-validate-and-fix-them",
+  "file": "hreflang-errors-how-to-validate-and-fix-them.jpg",
+  "alt": "Cover card: hreflang errors: how to validate and fix them",
+  "query": "",
+  "title": "hreflang errors: how to validate and fix them",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "web-fonts-without-layout-shift-or-slow-text": {
+  "id": "cover:web-fonts-without-layout-shift-or-slow-text",
+  "file": "web-fonts-without-layout-shift-or-slow-text.jpg",
+  "alt": "Cover card: Web fonts without layout shift or slow text",
+  "query": "",
+  "title": "Web fonts without layout shift or slow text",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
