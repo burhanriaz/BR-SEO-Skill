@@ -908,5 +908,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "auditing-a-next-js-site-for-seo": {
+  "id": "cover:auditing-a-next-js-site-for-seo",
+  "file": "auditing-a-next-js-site-for-seo.jpg",
+  "alt": "Cover card: Auditing a Next.js site for SEO",
+  "query": "",
+  "title": "Auditing a Next.js site for SEO",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "crawl-budget-when-it-matters-and-when-it-doesnt": {
+  "id": "cover:crawl-budget-when-it-matters-and-when-it-doesnt",
+  "file": "crawl-budget-when-it-matters-and-when-it-doesnt.jpg",
+  "alt": "Cover card: Crawl budget: when it matters and when it doesn't",
+  "query": "",
+  "title": "Crawl budget: when it matters and when it doesn't",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "topical-authority-how-to-build-it-with-content-clusters": {
+  "id": "cover:topical-authority-how-to-build-it-with-content-clusters",
+  "file": "topical-authority-how-to-build-it-with-content-clusters.jpg",
+  "alt": "Cover card: Topical authority: how to build it with content clusters",
+  "query": "",
+  "title": "Topical authority: how to build it with content clusters",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
