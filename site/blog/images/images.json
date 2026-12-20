@@ -986,5 +986,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "auditing-a-single-page-app-react-or-vue-for-seo": {
+  "id": "cover:auditing-a-single-page-app-react-or-vue-for-seo",
+  "file": "auditing-a-single-page-app-react-or-vue-for-seo.jpg",
+  "alt": "Cover card: Auditing a single-page app (React or Vue) for SEO",
+  "query": "",
+  "title": "Auditing a single-page app (React or Vue) for SEO",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "caching-and-compression-headers-for-faster-pages": {
+  "id": "cover:caching-and-compression-headers-for-faster-pages",
+  "file": "caching-and-compression-headers-for-faster-pages.jpg",
+  "alt": "Cover card: Caching and compression headers for faster pages",
+  "query": "",
+  "title": "Caching and compression headers for faster pages",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "translating-vs-localizing-content-for-seo": {
+  "id": "cover:translating-vs-localizing-content-for-seo",
+  "file": "translating-vs-localizing-content-for-seo.jpg",
+  "alt": "Cover card: Translating vs localizing content for SEO",
+  "query": "",
+  "title": "Translating vs localizing content for SEO",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
