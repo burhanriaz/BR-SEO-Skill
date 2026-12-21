@@ -1025,5 +1025,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "broken-link-building-and-link-reclamation": {
+  "id": "cover:broken-link-building-and-link-reclamation",
+  "file": "broken-link-building-and-link-reclamation.jpg",
+  "alt": "Cover card: Broken link building and link reclamation",
+  "query": "",
+  "title": "Broken link building and link reclamation",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "faceted-navigation-seo-without-crawl-traps": {
+  "id": "cover:faceted-navigation-seo-without-crawl-traps",
+  "file": "faceted-navigation-seo-without-crawl-traps.jpg",
+  "alt": "Cover card: Faceted navigation SEO without crawl traps",
+  "query": "",
+  "title": "Faceted navigation SEO without crawl traps",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "making-your-website-usable-by-ai-agents-that-browse": {
+  "id": "cover:making-your-website-usable-by-ai-agents-that-browse",
+  "file": "making-your-website-usable-by-ai-agents-that-browse.jpg",
+  "alt": "Cover card: Making your website usable by AI agents that browse",
+  "query": "",
+  "title": "Making your website usable by AI agents that browse",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
