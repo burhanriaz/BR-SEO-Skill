@@ -1064,5 +1064,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "how-to-test-structured-data-rich-results-test-vs-schema-validator": {
+  "id": "cover:how-to-test-structured-data-rich-results-test-vs-schema-validator",
+  "file": "how-to-test-structured-data-rich-results-test-vs-schema-validator.jpg",
+  "alt": "Cover card: How to test structured data: Rich Results Test vs Schema Validator",
+  "query": "",
+  "title": "How to test structured data: Rich Results Test vs Schema Validator",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "mobile-first-indexing-what-must-match-between-mobile-and-desktop": {
+  "id": "cover:mobile-first-indexing-what-must-match-between-mobile-and-desktop",
+  "file": "mobile-first-indexing-what-must-match-between-mobile-and-desktop.jpg",
+  "alt": "Cover card: Mobile-first indexing: what must match between mobile and desktop",
+  "query": "",
+  "title": "Mobile-first indexing: what must match between mobile and desktop",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "writing-comparison-and-alternatives-pages-that-rank-fairly": {
+  "id": "cover:writing-comparison-and-alternatives-pages-that-rank-fairly",
+  "file": "writing-comparison-and-alternatives-pages-that-rank-fairly.jpg",
+  "alt": "Cover card: Writing comparison and alternatives pages that rank fairly",
+  "query": "",
+  "title": "Writing comparison and alternatives pages that rank fairly",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
