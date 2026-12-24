@@ -1142,5 +1142,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "programmatic-seo-without-thin-content-or-spam-risk": {
+  "id": "cover:programmatic-seo-without-thin-content-or-spam-risk",
+  "file": "programmatic-seo-without-thin-content-or-spam-risk.jpg",
+  "alt": "Cover card: Programmatic SEO without thin content or spam risk",
+  "query": "",
+  "title": "Programmatic SEO without thin content or spam risk",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "site-migration-seo-checklist-move-without-losing-traffic": {
+  "id": "cover:site-migration-seo-checklist-move-without-losing-traffic",
+  "file": "site-migration-seo-checklist-move-without-losing-traffic.jpg",
+  "alt": "Cover card: Site migration SEO checklist: move without losing traffic",
+  "query": "",
+  "title": "Site migration SEO checklist: move without losing traffic",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "tracking-chatgpt-and-perplexity-referral-traffic-in-ga4": {
+  "id": "cover:tracking-chatgpt-and-perplexity-referral-traffic-in-ga4",
+  "file": "tracking-chatgpt-and-perplexity-referral-traffic-in-ga4.jpg",
+  "alt": "Cover card: Tracking ChatGPT and Perplexity referral traffic in GA4",
+  "query": "",
+  "title": "Tracking ChatGPT and Perplexity referral traffic in GA4",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
