@@ -1181,5 +1181,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "json-ld-id-and-entity-graphs-explained-simply": {
+  "id": "cover:json-ld-id-and-entity-graphs-explained-simply",
+  "file": "json-ld-id-and-entity-graphs-explained-simply.jpg",
+  "alt": "Cover card: JSON-LD @id and entity graphs explained simply",
+  "query": "",
+  "title": "JSON-LD @id and entity graphs explained simply",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "multi-regional-ecommerce-seo-basics": {
+  "id": "cover:multi-regional-ecommerce-seo-basics",
+  "file": "multi-regional-ecommerce-seo-basics.jpg",
+  "alt": "Cover card: Multi-regional ecommerce SEO basics",
+  "query": "",
+  "title": "Multi-regional ecommerce SEO basics",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "performance-budgets-keep-your-site-fast-after-launch": {
+  "id": "cover:performance-budgets-keep-your-site-fast-after-launch",
+  "file": "performance-budgets-keep-your-site-fast-after-launch.jpg",
+  "alt": "Cover card: Performance budgets: keep your site fast after launch",
+  "query": "",
+  "title": "Performance budgets: keep your site fast after launch",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
