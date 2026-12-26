@@ -1220,5 +1220,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "diagnosing-a-sudden-ranking-drop-after-a-google-update": {
+  "id": "cover:diagnosing-a-sudden-ranking-drop-after-a-google-update",
+  "file": "diagnosing-a-sudden-ranking-drop-after-a-google-update.jpg",
+  "alt": "Cover card: Diagnosing a sudden ranking drop after a Google update",
+  "query": "",
+  "title": "Diagnosing a sudden ranking drop after a Google update",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "https-hsts-and-mixed-content-the-security-basics-that-affect-seo": {
+  "id": "cover:https-hsts-and-mixed-content-the-security-basics-that-affect-seo",
+  "file": "https-hsts-and-mixed-content-the-security-basics-that-affect-seo.jpg",
+  "alt": "Cover card: HTTPS, HSTS and mixed content: the security basics that affect SEO",
+  "query": "",
+  "title": "HTTPS, HSTS and mixed content: the security basics that affect SEO",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "nofollow-sponsored-and-ugc-link-attributes-explained": {
+  "id": "cover:nofollow-sponsored-and-ugc-link-attributes-explained",
+  "file": "nofollow-sponsored-and-ugc-link-attributes-explained.jpg",
+  "alt": "Cover card: nofollow, sponsored and ugc: link attributes explained",
+  "query": "",
+  "title": "nofollow, sponsored and ugc: link attributes explained",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
