@@ -1259,5 +1259,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "common-structured-data-errors-and-how-to-fix-them": {
+  "id": "cover:common-structured-data-errors-and-how-to-fix-them",
+  "file": "common-structured-data-errors-and-how-to-fix-them.jpg",
+  "alt": "Cover card: Common structured data errors and how to fix them",
+  "query": "",
+  "title": "Common structured data errors and how to fix them",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "content-signals-in-robots-txt-the-emerging-ai-use-controls": {
+  "id": "cover:content-signals-in-robots-txt-the-emerging-ai-use-controls",
+  "file": "content-signals-in-robots-txt-the-emerging-ai-use-controls.jpg",
+  "alt": "Cover card: Content Signals in robots.txt: the emerging AI-use controls",
+  "query": "",
+  "title": "Content Signals in robots.txt: the emerging AI-use controls",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "how-to-use-ai-to-write-content-without-hurting-rankings": {
+  "id": "cover:how-to-use-ai-to-write-content-without-hurting-rankings",
+  "file": "how-to-use-ai-to-write-content-without-hurting-rankings.jpg",
+  "alt": "Cover card: How to use AI to write content without hurting rankings",
+  "query": "",
+  "title": "How to use AI to write content without hurting rankings",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
