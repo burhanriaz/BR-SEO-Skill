@@ -1415,5 +1415,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "103-early-hints-explained": {
+  "id": "cover:103-early-hints-explained",
+  "file": "103-early-hints-explained.jpg",
+  "alt": "Cover card: 103 Early Hints explained",
+  "query": "",
+  "title": "103 Early Hints explained",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "adding-json-ld-in-next-js-and-react-without-hydration-issues": {
+  "id": "cover:adding-json-ld-in-next-js-and-react-without-hydration-issues",
+  "file": "adding-json-ld-in-next-js-and-react-without-hydration-issues.jpg",
+  "alt": "Cover card: Adding JSON-LD in Next.js and React without hydration issues",
+  "query": "",
+  "title": "Adding JSON-LD in Next.js and React without hydration issues",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "angular-seo-server-side-rendering-and-hydration-with-angular": {
+  "id": "cover:angular-seo-server-side-rendering-and-hydration-with-angular",
+  "file": "angular-seo-server-side-rendering-and-hydration-with-angular.jpg",
+  "alt": "Cover card: Angular SEO: server-side rendering and hydration with Angular",
+  "query": "",
+  "title": "Angular SEO: server-side rendering and hydration with Angular",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
