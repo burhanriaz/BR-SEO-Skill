@@ -1493,5 +1493,44 @@
   "landing": "",
   "license": "own",
   "license_url": ""
+ },
+ "ad-slots-without-layout-shift-reserve-space-that-works": {
+  "id": "cover:ad-slots-without-layout-shift-reserve-space-that-works",
+  "file": "ad-slots-without-layout-shift-reserve-space-that-works.jpg",
+  "alt": "Cover card: Ad slots without layout shift: reserve space that works",
+  "query": "",
+  "title": "Ad slots without layout shift: reserve space that works",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "automatic-ip-and-language-redirects-why-they-hurt-seo": {
+  "id": "cover:automatic-ip-and-language-redirects-why-they-hurt-seo",
+  "file": "automatic-ip-and-language-redirects-why-they-hurt-seo.jpg",
+  "alt": "Cover card: Automatic IP and language redirects: why they hurt SEO",
+  "query": "",
+  "title": "Automatic IP and language redirects: why they hurt SEO",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
+ },
+ "content-silos-myth-and-reality": {
+  "id": "cover:content-silos-myth-and-reality",
+  "file": "content-silos-myth-and-reality.jpg",
+  "alt": "Cover card: Content silos: myth and reality",
+  "query": "",
+  "title": "Content silos: myth and reality",
+  "creator": "",
+  "creator_url": "",
+  "source": "",
+  "landing": "",
+  "license": "own",
+  "license_url": ""
  }
 }
